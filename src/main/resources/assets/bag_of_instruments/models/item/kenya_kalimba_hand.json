@@ -1,0 +1,577 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/kenya_kalimba"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        37,
+        -35,
+        -2
+      ],
+      "translation": [
+        0.5,
+        1,
+        -2.1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        37,
+        -35,
+        -2
+      ],
+      "translation": [
+        0.5,
+        1,
+        -2.1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -124,
+        28,
+        -180
+      ],
+      "scale": [
+        1.133,
+        1.133,
+        1.133
+      ],
+      "translation": [
+        0,
+        0.317,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Acacia box",
+      "from": [
+        3.5,
+        5.5,
+        3
+      ],
+      "to": [
+        12.5,
+        8.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            4.5,
+            5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            5,
+            4.5,
+            10
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            11.5,
+            4.5,
+            13
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            13,
+            4.5,
+            14.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            10,
+            5,
+            11.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            10,
+            5,
+            11.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tine",
+      "from": [
+        11.5,
+        8.5,
+        9
+      ],
+      "to": [
+        12.5,
+        9.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            2.5,
+            5,
+            4.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            15.5,
+            6.5,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            15.5,
+            6.5,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tine",
+      "from": [
+        9.5,
+        8.5,
+        8
+      ],
+      "to": [
+        10.5,
+        9.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            0,
+            5,
+            2.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            15,
+            7,
+            15.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            15,
+            7,
+            15.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tine",
+      "from": [
+        7.5,
+        8.5,
+        7
+      ],
+      "to": [
+        8.5,
+        9.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            11.5,
+            5,
+            14.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            14.5,
+            7.5,
+            15
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            14.5,
+            7.5,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tine",
+      "from": [
+        5.5,
+        8.5,
+        8
+      ],
+      "to": [
+        6.5,
+        9.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            0,
+            5,
+            2.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            15,
+            7,
+            15.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            15,
+            7,
+            15.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tine",
+      "from": [
+        3.5,
+        8.5,
+        9
+      ],
+      "to": [
+        4.5,
+        9.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            2.5,
+            5,
+            4.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            15.5,
+            7,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            15.5,
+            6.5,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            15.5,
+            6.5,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bridge",
+      "from": [
+        3.5,
+        9.5,
+        11
+      ],
+      "to": [
+        12.5,
+        10.5,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            14.5,
+            4.5,
+            15
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            15,
+            4.5,
+            15.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            15.5,
+            4.5,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            15.5,
+            4.5,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            7,
+            15,
+            7.5,
+            15.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            7,
+            15,
+            7.5,
+            15.5
+          ]
+        }
+      }
+    }
+  ]
+}

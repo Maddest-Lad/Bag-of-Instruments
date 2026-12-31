@@ -1,0 +1,621 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/tenor_sax"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        2,
+        47,
+        -10
+      ],
+      "translation": [
+        0.65,
+        2.45,
+        -9.05
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        2,
+        47,
+        -10
+      ],
+      "translation": [
+        0.65,
+        2.45,
+        -9.05
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        7,
+        -26,
+        3
+      ],
+      "translation": [
+        -1.2,
+        -5.8,
+        -1.2
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        7,
+        -26,
+        3
+      ],
+      "translation": [
+        -1.2,
+        -5.8,
+        -1.2
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -143.405,
+        48.167,
+        160.207
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ],
+      "translation": [
+        1.276,
+        -0.358,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        76,
+        90
+      ],
+      "scale": [
+        0.484,
+        0.484,
+        0.484
+      ],
+      "translation": [
+        0.41,
+        1.883,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Stack",
+      "from": [
+        7,
+        3.5,
+        8.5
+      ],
+      "to": [
+        9,
+        13.5,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            1,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            5,
+            1,
+            10
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            1,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            1,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bow",
+      "from": [
+        7,
+        1.5,
+        3.5
+      ],
+      "to": [
+        9,
+        3.5,
+        10.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            4.5,
+            2,
+            8
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            0,
+            2.5,
+            3.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            7,
+            3,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            7,
+            3,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3.5,
+            5,
+            4.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3.5,
+            5,
+            4.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Branch",
+      "from": [
+        7,
+        3.5,
+        3.5
+      ],
+      "to": [
+        9,
+        6.5,
+        5.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            11,
+            3,
+            12.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            11,
+            3,
+            12.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            11,
+            3,
+            12.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            11,
+            3,
+            12.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bell",
+      "from": [
+        6,
+        6.5,
+        2.5
+      ],
+      "to": [
+        10,
+        8.5,
+        6.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            4.5,
+            4,
+            6.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            15,
+            2,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            15,
+            2,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            15,
+            2,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            15,
+            2,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "name": "Rim",
+      "from": [
+        5,
+        8.5,
+        1.5
+      ],
+      "to": [
+        11,
+        9.5,
+        7.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            0,
+            5.5,
+            3
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            8,
+            4,
+            11
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            3,
+            5.5,
+            3.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            3,
+            5.5,
+            3.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            3,
+            5.5,
+            3.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            3,
+            5.5,
+            3.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Keywork",
+      "from": [
+        6,
+        3.5,
+        8.5
+      ],
+      "to": [
+        7,
+        12.5,
+        10.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            13.5,
+            2.5,
+            14.5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            14.5,
+            2.5,
+            15.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            0,
+            1.5,
+            4.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            0,
+            1.5,
+            4.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            10,
+            1,
+            14.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Neck",
+      "from": [
+        7,
+        13.5,
+        8.5
+      ],
+      "to": [
+        9,
+        14.5,
+        12.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            11,
+            2,
+            13
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            13,
+            2,
+            15
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            14.5,
+            1,
+            15
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            6.5,
+            4,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            6.5,
+            4,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "name": "Mouthpiece",
+      "from": [
+        7,
+        13.5,
+        12.5
+      ],
+      "to": [
+        9,
+        14.5,
+        14.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            7,
+            4,
+            8
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            12.5,
+            3,
+            13.5
+          ],
+          "rotation": 180
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            15.5,
+            3,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            15.5,
+            3,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            15.5,
+            3,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

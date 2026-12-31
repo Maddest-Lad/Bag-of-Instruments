@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/xylophone_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -48,
+        -24,
+        0
+      ],
+      "scale": [
+        0.917,
+        0.917,
+        0.917
+      ],
+      "translation": [
+        -0.373,
+        -0.618,
+        -4.114
+      ]
+    }
+  }
+}

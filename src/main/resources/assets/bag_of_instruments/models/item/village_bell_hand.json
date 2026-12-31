@@ -1,0 +1,511 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/village_bell"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        8,
+        155,
+        -16
+      ],
+      "translation": [
+        1,
+        2.17,
+        -9.35
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        8,
+        155,
+        -16
+      ],
+      "translation": [
+        1,
+        2.17,
+        -9.35
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        -2,
+        -29,
+        0
+      ],
+      "translation": [
+        -0.1,
+        -6.1,
+        0.3
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -2,
+        -29,
+        0
+      ],
+      "translation": [
+        -0.1,
+        -6.1,
+        0.3
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -161,
+        32,
+        -180
+      ],
+      "scale": [
+        1.189,
+        1.189,
+        1.189
+      ],
+      "translation": [
+        0,
+        -0.151,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -180,
+        0,
+        -180
+      ],
+      "scale": [
+        0.705,
+        0.705,
+        0.705
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Skirt",
+      "from": [
+        3.625,
+        3.625,
+        3.625
+      ],
+      "to": [
+        12.375,
+        5.375,
+        12.375
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            3,
+            5,
+            8
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            5,
+            13
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            13,
+            5,
+            14
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            13,
+            5,
+            14
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            13,
+            5,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            13,
+            5,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bell",
+      "from": [
+        4.5,
+        5.375,
+        4.5
+      ],
+      "to": [
+        11.5,
+        9.75,
+        11.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            0,
+            16,
+            4
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            5,
+            3,
+            9,
+            5.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            9,
+            4,
+            13,
+            6.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            9,
+            4,
+            13,
+            6.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            9,
+            4,
+            13,
+            6.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Clapper",
+      "from": [
+        7.125,
+        2.75,
+        7.125
+      ],
+      "to": [
+        8.875,
+        3.625,
+        8.875
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            11,
+            3,
+            12,
+            4
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            15,
+            2.5,
+            15.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            15,
+            2.5,
+            15.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            15,
+            2.5,
+            15.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            15,
+            2.5,
+            15.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Strut",
+      "from": [
+        9.75,
+        9.75,
+        7.125
+      ],
+      "to": [
+        10.625,
+        11.5,
+        8.875
+      ],
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            15,
+            1.5,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            15,
+            1.5,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            15,
+            1,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "name": "Strut",
+      "from": [
+        5.375,
+        9.75,
+        7.125
+      ],
+      "to": [
+        6.25,
+        11.5,
+        8.875
+      ],
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            15,
+            1.5,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            15,
+            1.5,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            15,
+            1,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "name": "Hanger",
+      "from": [
+        6.25,
+        9.75,
+        7.125
+      ],
+      "to": [
+        9.75,
+        11.5,
+        8.875
+      ],
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            9,
+            3,
+            11,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            9,
+            3,
+            11,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "name": "Oak yoke",
+      "from": [
+        2.75,
+        11.5,
+        6.25
+      ],
+      "to": [
+        13.25,
+        13.25,
+        9.75
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            6,
+            2
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            0,
+            12,
+            2
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            2,
+            6,
+            3
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            2,
+            12,
+            3
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            14,
+            2,
+            15
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            14,
+            2,
+            15
+          ]
+        }
+      }
+    }
+  ]
+}

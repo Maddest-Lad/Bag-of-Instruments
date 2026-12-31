@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/solo_vox_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        3.974,
+        -28.614,
+        36.027
+      ],
+      "scale": [
+        1.186,
+        1.186,
+        1.186
+      ],
+      "translation": [
+        0.349,
+        0,
+        -3.779
+      ]
+    }
+  }
+}

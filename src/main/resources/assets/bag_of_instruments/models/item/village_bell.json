@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/village_bell_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -19,
+        -32,
+        0
+      ],
+      "scale": [
+        1.189,
+        1.189,
+        1.189
+      ],
+      "translation": [
+        0,
+        -0.151,
+        -8.471
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/music_box_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -30,
+        -27,
+        0
+      ],
+      "scale": [
+        1.004,
+        1.004,
+        1.004
+      ],
+      "translation": [
+        -0.228,
+        -0.565,
+        -8.121
+      ]
+    }
+  }
+}

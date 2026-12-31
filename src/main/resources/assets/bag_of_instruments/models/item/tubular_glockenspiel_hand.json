@@ -1,0 +1,501 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/tubular_glockenspiel"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        37,
+        -35,
+        -2
+      ],
+      "translation": [
+        0.5,
+        1,
+        -2.1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        37,
+        -35,
+        -2
+      ],
+      "translation": [
+        0.5,
+        1,
+        -2.1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -134,
+        25,
+        -180
+      ],
+      "scale": [
+        0.918,
+        0.918,
+        0.918
+      ],
+      "translation": [
+        0.388,
+        -0.598,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "scale": [
+        0.493,
+        0.493,
+        0.493
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Soundboard",
+      "from": [
+        0.5,
+        7,
+        6
+      ],
+      "to": [
+        15.5,
+        8,
+        10
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            7.5,
+            2
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            7.5,
+            0,
+            15,
+            0.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            7.5,
+            0.5,
+            15,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3,
+            3.5,
+            3.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3,
+            3.5,
+            3.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 1",
+      "from": [
+        12.5,
+        8,
+        4
+      ],
+      "to": [
+        15.5,
+        9,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            7.5,
+            1,
+            9,
+            5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            9,
+            1,
+            10.5,
+            5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3.5,
+            3,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3.5,
+            4.5,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            10.5,
+            1,
+            14.5,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 2",
+      "from": [
+        9.5,
+        8,
+        4
+      ],
+      "to": [
+        12.5,
+        9,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            7.5,
+            1,
+            9,
+            5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            9,
+            1,
+            10.5,
+            5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3.5,
+            3,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3.5,
+            4.5,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            10.5,
+            1,
+            14.5,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 3",
+      "from": [
+        6.5,
+        8,
+        4
+      ],
+      "to": [
+        9.5,
+        9,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            14.5,
+            1,
+            16,
+            4.5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            10.5,
+            1.5,
+            12,
+            5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3.5,
+            3,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3.5,
+            4.5,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            4.5,
+            15.5,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 4",
+      "from": [
+        3.5,
+        8,
+        5
+      ],
+      "to": [
+        6.5,
+        9,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            1.5,
+            13.5,
+            4.5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            2,
+            1.5,
+            5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3.5,
+            3,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3.5,
+            4.5,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            2,
+            4.5,
+            2.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 5",
+      "from": [
+        0.5,
+        8,
+        5
+      ],
+      "to": [
+        3.5,
+        9,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            4.5,
+            2,
+            6,
+            4.5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            2,
+            7.5,
+            4.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3.5,
+            3,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3.5,
+            4.5,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            2.5,
+            4,
+            3
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/tinker_bell_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -10.126,
+        -31.732,
+        19.963
+      ],
+      "scale": [
+        1.245,
+        1.245,
+        1.245
+      ],
+      "translation": [
+        -1.355,
+        0.449,
+        -7.557
+      ]
+    }
+  }
+}

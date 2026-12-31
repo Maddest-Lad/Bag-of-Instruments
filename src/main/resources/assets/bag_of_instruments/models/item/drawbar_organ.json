@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/drawbar_organ_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -58,
+        -15,
+        0
+      ],
+      "scale": [
+        0.844,
+        0.844,
+        0.844
+      ],
+      "translation": [
+        0,
+        0.54,
+        -4.801
+      ]
+    }
+  }
+}

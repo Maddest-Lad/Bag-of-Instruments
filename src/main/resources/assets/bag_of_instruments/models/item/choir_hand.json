@@ -1,0 +1,567 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/choir"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        13,
+        147,
+        0
+      ],
+      "translation": [
+        0.85,
+        2.9,
+        -9.25
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        13,
+        147,
+        0
+      ],
+      "translation": [
+        0.85,
+        2.9,
+        -9.25
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        30,
+        -12,
+        -2
+      ],
+      "translation": [
+        -4.2,
+        1.2,
+        -2.8
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        30,
+        -12,
+        -2
+      ],
+      "translation": [
+        -4.2,
+        1.2,
+        -2.8
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -158,
+        24,
+        -180
+      ],
+      "scale": [
+        1.034,
+        1.034,
+        1.034
+      ],
+      "translation": [
+        0,
+        0.65,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -180,
+        0,
+        -180
+      ],
+      "scale": [
+        0.569,
+        0.569,
+        0.569
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Choir loft",
+      "from": [
+        1.5,
+        2,
+        5
+      ],
+      "to": [
+        14.5,
+        5,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            6.5,
+            3
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            0,
+            13,
+            3
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            3,
+            6.5,
+            4.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6.5,
+            3,
+            13,
+            4.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            4.5,
+            3,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            4.5,
+            3,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "name": "Singer 1",
+      "from": [
+        10.5,
+        5,
+        7
+      ],
+      "to": [
+        13.5,
+        11,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            14.5,
+            7,
+            16,
+            9
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            14.5,
+            4,
+            16,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            14.5,
+            4,
+            16,
+            7
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            2,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            2,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crown",
+      "from": [
+        11.5,
+        11,
+        8
+      ],
+      "to": [
+        12.5,
+        12,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            15.5,
+            1
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            1,
+            16,
+            1.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            1,
+            16,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Singer 2",
+      "from": [
+        6.5,
+        5,
+        7
+      ],
+      "to": [
+        9.5,
+        13,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            14.5,
+            7,
+            16,
+            9
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            13,
+            4,
+            14.5,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            13,
+            4,
+            14.5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            13,
+            0,
+            15,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            13,
+            0,
+            15,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crown",
+      "from": [
+        7.5,
+        13,
+        8
+      ],
+      "to": [
+        8.5,
+        14,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            15.5,
+            1
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            1,
+            16,
+            1.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            1,
+            16,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Singer 3",
+      "from": [
+        2.5,
+        5,
+        7
+      ],
+      "to": [
+        5.5,
+        11,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            14.5,
+            7,
+            16,
+            9
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            14.5,
+            4,
+            16,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            14.5,
+            4,
+            16,
+            7
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            2,
+            11
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            2,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crown",
+      "from": [
+        3.5,
+        11,
+        8
+      ],
+      "to": [
+        4.5,
+        12,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            15.5,
+            1
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            1,
+            16,
+            1.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            1,
+            16,
+            1.5
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3231 @@
+{
+  "format": "Mono 24000 Hz Ogg Vorbis, c1 to c8. MIDI 60 is c4.",
+  "processing": [
+    "Each note was resampled from the nearest recording.",
+    "SoundFont presets were rendered without effects at velocity 96.",
+    "Notes were mixed to mono, high-pass filtered at 13 Hz, trimmed, faded and matched in volume."
+  ],
+  "renderer": "FluidSynth 2.6.0",
+  "sha256": {
+    "FluidR3-GM/FluidR3_GM.sf2": "74594e8f4250680adf590507a306655a299935343583256f3b722c48a1bc1cb0",
+    "Touhou/Touhou.sf2": "c05372f76164aac916f9913550fab9d30d650cf205f000da27513ab98054b419",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_med_01.wav": "484de6300831ebb267a867a4c435567bacfb77aed953f317fde5b1c312bafac4",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav": "fd9c329513ed9d54c36174bbe45add471a80ffad411c686428bbf0bbc0121438",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav": "4d0ffc47858d0c4545191eef3240d470c40df1c090841c0fb2ae2f47900794ee",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav": "3e88c006eef05e8f7891f8f6027042006199a4ec3b53a0ad7308f9782a52d4df",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav": "d676b76e3850d85333c85b1fc77d20f4524ff2e9e6f03551f52c5b22fbe8ab30",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_med_01.wav": "d93fc6f7b399ac28d1ecf91987e9eb55b34024c6033b7f0e3aaf35f49d51a2f2",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/G0_medium1.wav": "49f98953a6ad3bc37226a8e7d6b49d82775ababe86015871244655055bef306b",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/C1_medium1.wav": "08622f13aa13410b4cc243fb9a461e463287c615349204826fd783ea5f040571",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/A1_medium1.wav": "46e10f99b6d583fcffc7449ec787d3f43a7d9ba5e2fa08d5ced88314d5ade5be",
+    "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass1_D#4_Fast_1_main.wav": "689b0794c3ea57825e51ddac092ccfa087814c142f88ec20764681b5997a1ba3",
+    "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass3_A#4_Fast_1_Main.wav": "1294cd4c0a5095a3845f344069b8781bf80fcf8b2c6647f65af3b262cf8cb17e",
+    "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass4_D5_Fast_1_Main.wav": "1404d10e7ff4ced99db9af3d95f2aa99edca3aee4163f7a88580f438d8ea6bb0",
+    "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2.wav": "b4bd2db5c868be7398e2028ec818a3edc3979e49df620f2250b786f2e45b3905",
+    "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#4_k2_vl3_rr2.wav": "79643a37ffc158acb9995390c3c20aa8d0246375e074e2ea38661313e58b6a5f",
+    "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav": "b26d42ab0fe80fd54ec8cfb1cea72ef26cd07ef2dae914e1ffa00471a05f1698",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C3_r01_main.wav": "47bec5759eb7b435c255dd7df38fbbd41306b75a4000a890b951b3640f0af50a",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C4_r01_main.wav": "89980f18db9e08a137d1fc18f0505281bd6c192021b9dd33dafb7d3117ef608c",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C5_r01_main.wav": "836f13d448c9d6d685da634368615c2f7c03b6fb5b99ac93627e1fbb40368e58",
+    "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C6_r01_main.wav": "202a0c95519668c7afb72835c5fd3a9a80805ba3cc9ea8bfc2f40a48d05b0283",
+    "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#0_rr1.wav": "db59d9f98cc199331856b852887f6dc02bfb2a293a2cc8df3b92a5f054c338f8",
+    "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C1_rr1.wav": "fdae7478a1f703516dca6227170574a43371d81d3aeeb7ee010f0c4b41ef359d",
+    "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C2_rr1.wav": "aa3618832bd0ad30a596429cbc709fc2b1b9e2c5996f4e0a447e5c045586640c",
+    "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C3_rr1.wav": "9b500613abfecb05086919fd79fcb724ac2e1adda1357e34718b0b4c0c5c6824",
+    "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C4_rr1.wav": "7563cde2ab6f9abfd3e1315bd5d578a8412ab1adf0fb56bcb8a1c5cf3d665539",
+    "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C5_rr1.wav": "f2f1352908c37128d98ed4c9ac4cbf3e9fd4df2e15cf480ef3441bdaf7cb6fba",
+    "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/db1_looped_f.wav": "98dcf5f101759b6374a3eb022c6878d36936a730e63eb3923fa75577b1eacb5a",
+    "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/c2_looped_f.wav": "040e99f82463796f554707f50860ee268a976d2f02647b5fa8d3ffa89dea24fe",
+    "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/c3_looped_f.wav": "a6134c146bc86a4bbb567d6ffff6af16626aba09701cfd53b4cfb86829fbfec3",
+    "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/ab3_looped_f.wav": "6d297c91cf78c1477dba3a9539cda436345ef3e60aa501ef0bfd79d7e0c663a9",
+    "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#1_vl2_rr1.wav": "3dd61445533661b0b1d550417aa54826b1c1edb6cdc25ee47019710c05e0b98c",
+    "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C2_vl2_rr1.wav": "40b8e77a074fc9ea524837da05e554d01b27f739f1af565f7a81d26d153bc57b",
+    "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C3_vl1_rr4.wav": "e13e2a8575231caba175e31ca61cb824c20b2e948ae1ef5e337228d47a1a2ea6",
+    "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A#3_vl1_rr3.wav": "5154c3dd155b22523a4805b601274256191440eeaeece60c282062773fcd9cc4",
+    "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C5_vl1_rr4.wav": "b4bfe0b790e3c841f9de38c0448096f444be758a6313383f0f8046430d21f2f6",
+    "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E5_vl2_rr1.wav": "79215d0e4ff8a748a2fbc0bffd39c657130acd3bafd3b195c6862d727920305f",
+    "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_F#3_rr1_Main.wav": "f531d860feaeacb5313ffbdd9a2dca2fc653065d303c88cd1b8bcf2acd0d9ff2",
+    "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_C4_rr1_Main.wav": "34c08414dc6f02eb37f97fbbaf9be1a92c27643ccf51ba20c8eabe8cd1357625",
+    "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_C5_rr1_Main.wav": "7f52cfd817d81285539eed7b1cb25121373dd2794707f987cecb8cef90bda0df",
+    "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_E5_rr1_Main.wav": "1c85378d25bd14c454e2eb8f06d34d4b0a41afd5294ad9f6bdd6a0d4952d5ccb",
+    "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/db2_p_rr1.wav": "8dcee4b9aafd2a33a09f48d57d75ed7f27a60f0ab06b93185759af35f212368f",
+    "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/c3_p_rr1.wav": "6dc716c5e3f995c74757d726afc2dbf67e13f28df4c916d8f2961a3dd20d18fc",
+    "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/c4_p_rr1.wav": "cc51fcb6d14a3d29f66533a58abcfe32998cb09d2b288290a65b2aea18b600c7",
+    "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/c5_p_rr1.wav": "f9c6a5388e9bae2f84c3641315d6fae5166eb442d0ea4f7e38488d5d76d31aa3",
+    "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/d6_p_rr1.wav": "fb532fc46461ab15c7222399d79f25b781eb90af4e2c2a3c9029e6b527ab5e9f",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db2_vl1_rr1.wav": "edee9d73f2f994fa1ca086a382ad1888af1c68e12d9eb3b2927df22a2b8697d7",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db3_vl1_rr1.wav": "70be17cdcf49039a2cca5fc42763919fa9400c31825e568f217a619b874cea1b",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db4_vl1_rr1.wav": "998d6f86111a77c15adbe040a96268e28fc80ef1094319ca8878ae6ff5c936e1",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db5_vl1_rr1.wav": "94d91fa291465f3b7f2c5afc12740b2d5ffaf29c524e4cce234e4e1ec415fc9c",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db6_vl1_rr1.wav": "d138919fba58bd3e2492fd023b7dbda634a66ea29165f5a0161abc913fba8af6",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/e2_vl2_rr1.wav": "bd2b0b239842e17f2988b902ed06eb9ec04b1ed62029fab57a907d1e518adcef",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db3_vl2_rr1.wav": "218b35012af886af7400e3634511580d06e3f2243bd22d15e22f2e4dfbab72aa",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db4_vl2_rr1.wav": "4c274836500ca0282c07271d33ae854031bf9528566c16891066d7f84e6fbc51",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db5_vl2_rr1.wav": "b062ed978d7aa28b1238e06e0549df7a191a1bf48df84816708df4920f9fe504",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db6_vl2_rr1.wav": "496d5c6b5590bade403ab1c1dde2c0bcba6deaaba57372190db09d8413437661",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db2_vl2_rr1.wav": "8154223dcd10aecb538e5048b1771a28cc260932d3f9fb23ba68e9495e40bc25",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db3_vl2_rr1.wav": "f94c04280c479ff539b4dfd2ea6e29ff766226f665311224257ec4f0393b15a8",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db4_vl2_rr1.wav": "dabd1e6617b5b9fdb3bd4a60e25ce3f0039a6be8608ed323cbc86e526bc767d6",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db5_vl2_rr1.wav": "442306963d601dd985ca19cdbbcdbdf61767cdf1ed978bbd221c6269aafb74ec",
+    "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db6_vl2_rr1.wav": "877cd2dc38c72013b7214964729d6a59933cd7a5d0e211befdc31b9cf6288aba",
+    "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/c1_f_rr1.wav": "2a61f03abb4dd2e5623bfe61101ed502223972cc3c951ef7e0ff55d8f3ac4198",
+    "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/b1_f_rr1.wav": "3dc4dec6e0c4a1d3fb691fae4cb40fb579adc93218b52131a1f974ef71bf986b",
+    "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/b2_f_rr1.wav": "198930c7edcf91780774e91703367668e88f62c4f39fc4b9ea77c8a47cf53cbd",
+    "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/d4_f_rr1.wav": "a56f021e86652a98c19ddc72def8cab4abe3c4ed8b0213c232a9e3b9340b632e",
+    "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/a4_f_rr1.wav": "b70c2fe8706c46799907224e076599407326bae15d425521391289eb049159a4",
+    "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C1_mf_d.wav": "14aa60d92bb5470d388340e761949d4317a0a24f53bad12a9ff0559ddff92943",
+    "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C2_mf_d.wav": "8bfc50e6f2c2925720db2793ab53cb8e801fbbbbcc8f5f290154c6cfd4b6871b",
+    "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C3_mf_d.wav": "da865eadda2f4edd7bc0714f5697db376dc0772673a1b5d7888c7785d42eda71",
+    "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C4_mf_d.wav": "95dfb42c88663b0f7e103bae8113c0834fb24bfb651671874734352eedd570a7",
+    "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C5_mf_d.wav": "9e025145317b63fa1328654aa156853f935a80e2ddaa11d3ccecf27288758e5b",
+    "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C1_2.wav": "7deb0dc576276eea16e8167b5b8f4d277d191d944b3b3a95e1a27c2cbed50987",
+    "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C2_2.wav": "277e30140ce94cc00df51d5f0a22aba63d9761396f1784b9df601f97ee3c4f27",
+    "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C3_2.wav": "da1e0f0fe8a547aa25c1970bf40b131870dd279640f6f84ab6439d0d10e03264",
+    "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C4_2.wav": "5d97ffe6dcb506962775e86c147f9501b400dceb56f1358ff40032cfa2747231"
+  },
+  "instruments": {
+    "rhodes_ep": {
+      "library": "FluidR3 GM",
+      "source": "Rhodes EP",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/004",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 50508,
+          "root": 24,
+          "samples": [
+            "0814 Rhodes C2(L)",
+            "0815 Rhodes C2(R)"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 50479,
+          "root": 36,
+          "samples": [
+            "0810 Rhodes C3(L)",
+            "0811 Rhodes C3(R)"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 50529,
+          "root": 48,
+          "samples": [
+            "0806 Rhodes C4(L)",
+            "0807 Rhodes C4(R)"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 50340,
+          "root": 60,
+          "samples": [
+            "0802 Rhodes C5(L)",
+            "0803 Rhodes C5(R)"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 49853,
+          "root": 72,
+          "samples": [
+            "0798 Rhodes C6(L)",
+            "0799 Rhodes C6(R)"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 49312,
+          "root": 84,
+          "samples": [
+            "0794 Rhodes C7(L)",
+            "0795 Rhodes C7(R)"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 38589,
+          "root": 96,
+          "samples": [
+            "0790 Rhodes C8(L)",
+            "0791 Rhodes C8(R)"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 38825,
+          "root": 108,
+          "samples": [
+            "0790 Rhodes C8(L)",
+            "0791 Rhodes C8(R)"
+          ]
+        }
+      }
+    },
+    "reed_ep": {
+      "library": "Touhou",
+      "source": "Wulitzer Piano",
+      "file": "Touhou/Touhou.sf2",
+      "program": "024/004",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "0174 wurly_m-b0"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "root": 36,
+          "samples": [
+            "0174 wurly_m-b0"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "root": 48,
+          "samples": [
+            "0178 wurly_m-b1"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "root": 60,
+          "samples": [
+            "0182 wurly_m-b2"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52364,
+          "root": 72,
+          "samples": [
+            "0186 wurly_m-b3"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52615,
+          "root": 84,
+          "samples": [
+            "0190 wurly_m-b4"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 50423,
+          "root": 96,
+          "samples": [
+            "0194 wurly_m-b5"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 36261,
+          "root": 96,
+          "samples": [
+            "0194 wurly_m-b5"
+          ]
+        }
+      }
+    },
+    "bright_ep": {
+      "library": "FluidR3 GM",
+      "source": "Legend EP 2 · Recording 7",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/005",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "take": 7,
+          "samples": [
+            "0691 EP 2 C 7(L)",
+            "0692 EP 2 C 7(R)"
+          ],
+          "root": 84.0,
+          "loopSeconds": [
+            2.439792,
+            2.643125
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "take": 7,
+          "samples": [
+            "0691 EP 2 C 7(L)",
+            "0692 EP 2 C 7(R)"
+          ],
+          "root": 84.0,
+          "loopSeconds": [
+            2.439792,
+            2.643125
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "take": 7,
+          "samples": [
+            "0691 EP 2 C 7(L)",
+            "0692 EP 2 C 7(R)"
+          ],
+          "root": 84.0,
+          "loopSeconds": [
+            2.439792,
+            2.643125
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "take": 7,
+          "samples": [
+            "0691 EP 2 C 7(L)",
+            "0692 EP 2 C 7(R)"
+          ],
+          "root": 84.0,
+          "loopSeconds": [
+            2.439792,
+            2.643125
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "take": 7,
+          "samples": [
+            "0691 EP 2 C 7(L)",
+            "0692 EP 2 C 7(R)"
+          ],
+          "root": 84.0,
+          "loopSeconds": [
+            2.439792,
+            2.643125
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "take": 7,
+          "samples": [
+            "0691 EP 2 C 7(L)",
+            "0692 EP 2 C 7(R)"
+          ],
+          "root": 84.0,
+          "loopSeconds": [
+            2.439792,
+            2.643125
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "take": 7,
+          "samples": [
+            "0691 EP 2 C 7(L)",
+            "0692 EP 2 C 7(R)"
+          ],
+          "root": 84.0,
+          "loopSeconds": [
+            2.439792,
+            2.643125
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 52800,
+          "take": 7,
+          "samples": [
+            "0691 EP 2 C 7(L)",
+            "0692 EP 2 C 7(R)"
+          ],
+          "root": 84.0,
+          "loopSeconds": [
+            2.439792,
+            2.643125
+          ]
+        }
+      }
+    },
+    "clavinet": {
+      "library": "FluidR3 GM",
+      "source": "Clavinet",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/007",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 50568,
+          "root": 24,
+          "samples": [
+            "0613 Clavinet G2"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 50328,
+          "root": 36,
+          "samples": [
+            "0618 Clavinet C3"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 50391,
+          "root": 48,
+          "samples": [
+            "0617 Clavinet C4"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 50351,
+          "root": 60,
+          "samples": [
+            "0616 Clavinet C5"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 50074,
+          "root": 72,
+          "samples": [
+            "0615 Clavinet C6"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 49349,
+          "root": 84,
+          "samples": [
+            "0614 Clavinet C7"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 40542,
+          "root": 96,
+          "samples": [
+            "0619 Clavinet G7"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 41438,
+          "root": 108,
+          "samples": [
+            "0619 Clavinet G7"
+          ]
+        }
+      }
+    },
+    "drawbar_organ": {
+      "library": "FluidR3 GM",
+      "source": "Drawbar Organ",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/016",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 51219,
+          "root": 24,
+          "samples": [
+            "1121 Drawbar Organ(L)",
+            "1122 Drawbar Organ(R)"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 50775,
+          "root": 36,
+          "samples": [
+            "1121 Drawbar Organ(L)",
+            "1122 Drawbar Organ(R)"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 50724,
+          "root": 48,
+          "samples": [
+            "1121 Drawbar Organ(L)",
+            "1122 Drawbar Organ(R)"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 50554,
+          "root": 60,
+          "samples": [
+            "1121 Drawbar Organ(L)",
+            "1122 Drawbar Organ(R)"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 50442,
+          "root": 72,
+          "samples": [
+            "1121 Drawbar Organ(L)",
+            "1122 Drawbar Organ(R)"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 50486,
+          "root": 84,
+          "samples": [
+            "1121 Drawbar Organ(L)",
+            "1122 Drawbar Organ(R)"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 50563,
+          "root": 96,
+          "samples": [
+            "1121 Drawbar Organ(L)",
+            "1122 Drawbar Organ(R)"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 50599,
+          "root": 108,
+          "samples": [
+            "1121 Drawbar Organ(L)",
+            "1122 Drawbar Organ(R)"
+          ]
+        }
+      }
+    },
+    "percussive_organ": {
+      "library": "FluidR3 GM",
+      "source": "Percussive Organ",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/017",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 50677,
+          "root": 24,
+          "samples": [
+            "0911 B3 D#3"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 51075,
+          "root": 36,
+          "samples": [
+            "0911 B3 D#3"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 51089,
+          "root": 48,
+          "samples": [
+            "0946 B3 C4"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 51008,
+          "root": 60,
+          "samples": [
+            "0939 B3 D5"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 51222,
+          "root": 72,
+          "samples": [
+            "0936 B3 C6"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 51143,
+          "root": 84,
+          "samples": [
+            "0933 B3 C7"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 51171,
+          "root": 96,
+          "samples": [
+            "0930 B3 G7"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 51224,
+          "root": 108,
+          "samples": [
+            "0930 B3 G7"
+          ]
+        }
+      }
+    },
+    "flemish_harpsichord": {
+      "library": "VCSL",
+      "source": "Flemish Harpsichord",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_F#0_rr1.wav",
+          "root": 30.0
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C1_rr1.wav",
+          "root": 35.99
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C2_rr1.wav",
+          "root": 48.014
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C3_rr1.wav",
+          "root": 59.99
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 50210,
+          "file": "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C4_rr1.wav",
+          "root": 71.99
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 26430,
+          "file": "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C5_rr1.wav",
+          "root": 83.969
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 13815,
+          "file": "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C5_rr1.wav",
+          "root": 83.969
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 7496,
+          "file": "VCSL-1.2.2-RC/Chordophones/Zithers/Harpsichord, Flemish/Sustains/Low/HarpsiRH_Low_Far_C5_rr1.wav",
+          "root": 83.969
+        }
+      }
+    },
+    "celesta": {
+      "library": "FluidR3 GM",
+      "source": "Celesta",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/008",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 44834,
+          "root": 24,
+          "samples": [
+            "0711 Celesta F# 3(L)",
+            "0712 Celesta F# 3(R)"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 37383,
+          "root": 36,
+          "samples": [
+            "0711 Celesta F# 3(L)",
+            "0712 Celesta F# 3(R)"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 36262,
+          "root": 48,
+          "samples": [
+            "0711 Celesta F# 3(L)",
+            "0712 Celesta F# 3(R)"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 40526,
+          "root": 60,
+          "samples": [
+            "0719 Celesta C 4(L)",
+            "0720 Celesta C 4(R)"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 35365,
+          "root": 72,
+          "samples": [
+            "0717 Celesta C 5(L)",
+            "0718 Celesta C 5(R)"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 30154,
+          "root": 84,
+          "samples": [
+            "0715 Celesta C 6(L)",
+            "0716 Celesta C 6(R)"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 23527,
+          "root": 96,
+          "samples": [
+            "0713 Celesta C 7(L)",
+            "0714 Celesta C 7(R)"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 23952,
+          "root": 108,
+          "samples": [
+            "0713 Celesta C 7(L)",
+            "0714 Celesta C 7(R)"
+          ]
+        }
+      }
+    },
+    "music_box": {
+      "library": "FluidR3 GM",
+      "source": "Music Box",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/010",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 47513,
+          "root": 24,
+          "samples": [
+            "1278 Music Box G#3"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 40436,
+          "root": 36,
+          "samples": [
+            "1278 Music Box G#3"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 36530,
+          "root": 48,
+          "samples": [
+            "1277 Music Box D4"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 35295,
+          "root": 60,
+          "samples": [
+            "1275 Music Box C5"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 26247,
+          "root": 72,
+          "samples": [
+            "1272 Music Box C#6"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 24280,
+          "root": 84,
+          "samples": [
+            "1269 Music Box E7"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 22798,
+          "root": 96,
+          "samples": [
+            "1268 Music Box F#7"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 22610,
+          "root": 108,
+          "samples": [
+            "1268 Music Box F#7"
+          ]
+        }
+      }
+    },
+    "square_lead": {
+      "library": "FluidR3 GM",
+      "source": "Square Lead",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/080",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 51546,
+          "root": 24,
+          "samples": [
+            "1375 Square Wave A1",
+            "1375 Square Wave A1"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 51780,
+          "root": 36,
+          "samples": [
+            "1375 Square Wave A1",
+            "1375 Square Wave A1"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 51854,
+          "root": 48,
+          "samples": [
+            "1375 Square Wave A1",
+            "1375 Square Wave A1"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 51964,
+          "root": 60,
+          "samples": [
+            "1374 Square Wave A2",
+            "1374 Square Wave A2"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 51964,
+          "root": 72,
+          "samples": [
+            "1373 Square Wave A3",
+            "1373 Square Wave A3"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 51980,
+          "root": 84,
+          "samples": [
+            "1372 Square Wave A4",
+            "1372 Square Wave A4"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 51532,
+          "root": 96,
+          "samples": [
+            "1371 Square Wave A5",
+            "1371 Square Wave A5"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 51937,
+          "root": 108,
+          "samples": [
+            "1371 Square Wave A5",
+            "1371 Square Wave A5"
+          ]
+        }
+      }
+    },
+    "saw_lead": {
+      "library": "FluidR3 GM",
+      "source": "Saw Wave",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/081",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 51647,
+          "root": 24,
+          "samples": [
+            "1380 Sawtooth Wave A1",
+            "1380 Sawtooth Wave A1"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 51711,
+          "root": 36,
+          "samples": [
+            "1380 Sawtooth Wave A1",
+            "1380 Sawtooth Wave A1"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 51954,
+          "root": 48,
+          "samples": [
+            "1380 Sawtooth Wave A1",
+            "1380 Sawtooth Wave A1"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 51868,
+          "root": 60,
+          "samples": [
+            "1379 Sawtooth Wave A2",
+            "1379 Sawtooth Wave A2"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 51794,
+          "root": 72,
+          "samples": [
+            "1378 Sawtooth Wave A3",
+            "1378 Sawtooth Wave A3"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 51714,
+          "root": 84,
+          "samples": [
+            "1377 Sawtooth Wave A4",
+            "1377 Sawtooth Wave A4"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52074,
+          "root": 96,
+          "samples": [
+            "1376 Sawtooth Wave A5",
+            "1376 Sawtooth Wave A5"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 51911,
+          "root": 108,
+          "samples": [
+            "1376 Sawtooth Wave A5",
+            "1376 Sawtooth Wave A5"
+          ]
+        }
+      }
+    },
+    "charang_lead": {
+      "library": "FluidR3 GM",
+      "source": "Charang",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/084",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 50789,
+          "root": 24,
+          "samples": [
+            "1380 Sawtooth Wave A1",
+            "1366 Smooth Saw A1",
+            "0613 Clavinet G2"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 50912,
+          "root": 36,
+          "samples": [
+            "1380 Sawtooth Wave A1",
+            "1366 Smooth Saw A1",
+            "0618 Clavinet C3"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 51180,
+          "root": 48,
+          "samples": [
+            "1380 Sawtooth Wave A1",
+            "1366 Smooth Saw A1",
+            "0617 Clavinet C4"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 50828,
+          "root": 60,
+          "samples": [
+            "1379 Sawtooth Wave A2",
+            "1365 Smooth Saw A2",
+            "0616 Clavinet C5"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 50988,
+          "root": 72,
+          "samples": [
+            "1378 Sawtooth Wave A3",
+            "1364 Smooth Saw A3",
+            "0615 Clavinet C6"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 50611,
+          "root": 84,
+          "samples": [
+            "1377 Sawtooth Wave A4",
+            "1363 Smooth Saw A4",
+            "0614 Clavinet C7"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 51085,
+          "root": 96,
+          "samples": [
+            "1376 Sawtooth Wave A5",
+            "1362 Smooth Saw A5",
+            "0619 Clavinet G7"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 51091,
+          "root": 108,
+          "samples": [
+            "1376 Sawtooth Wave A5",
+            "1362 Smooth Saw A5",
+            "0619 Clavinet G7"
+          ]
+        }
+      }
+    },
+    "synth_strings": {
+      "library": "FluidR3 GM",
+      "source": "Synth Strings 2",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/051",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "1224 saw-fb-110",
+            "1221 saw-fb-880",
+            "1221 saw-fb-880"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "root": 36,
+          "samples": [
+            "1224 saw-fb-110",
+            "1221 saw-fb-880",
+            "1221 saw-fb-880"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "root": 48,
+          "samples": [
+            "1224 saw-fb-110",
+            "1221 saw-fb-880",
+            "1221 saw-fb-880"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "root": 60,
+          "samples": [
+            "1224 saw-fb-110",
+            "1221 saw-fb-880",
+            "1221 saw-fb-880"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "root": 72,
+          "samples": [
+            "1223 saw-fb-220",
+            "1221 saw-fb-880",
+            "1221 saw-fb-880"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "root": 84,
+          "samples": [
+            "1222 saw-fb-440",
+            "1221 saw-fb-880",
+            "1221 saw-fb-880"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "root": 84,
+          "samples": [
+            "1222 saw-fb-440",
+            "1221 saw-fb-880",
+            "1221 saw-fb-880"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 50400,
+          "root": 84,
+          "samples": [
+            "1222 saw-fb-440",
+            "1221 saw-fb-880",
+            "1221 saw-fb-880"
+          ]
+        }
+      }
+    },
+    "fantasia": {
+      "library": "FluidR3 GM",
+      "source": "Fantasia",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/088",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "1224 saw-fb-110",
+            "0968 Halo Pad(R)",
+            "1361 Fantasia"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "root": 36,
+          "samples": [
+            "1224 saw-fb-110",
+            "0968 Halo Pad(R)",
+            "1361 Fantasia"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "root": 48,
+          "samples": [
+            "1223 saw-fb-220",
+            "0968 Halo Pad(R)",
+            "1361 Fantasia"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "root": 60,
+          "samples": [
+            "1222 saw-fb-440",
+            "0968 Halo Pad(R)",
+            "1361 Fantasia"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "root": 72,
+          "samples": [
+            "1221 saw-fb-880",
+            "0968 Halo Pad(R)",
+            "1361 Fantasia"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "root": 84,
+          "samples": [
+            "1221 saw-fb-880",
+            "0968 Halo Pad(R)",
+            "1361 Fantasia"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "root": 96,
+          "samples": [
+            "1221 saw-fb-880",
+            "0968 Halo Pad(R)",
+            "1361 Fantasia"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 52800,
+          "root": 108,
+          "samples": [
+            "0968 Halo Pad(R)",
+            "0967 Halo Pad(L)"
+          ]
+        }
+      }
+    },
+    "crystal": {
+      "library": "FluidR3 GM",
+      "source": "Crystal",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/098",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 49316,
+          "root": 24,
+          "samples": [
+            "0712 Celesta F# 3(R)",
+            "1375 Square Wave A1"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 42696,
+          "root": 36,
+          "samples": [
+            "0712 Celesta F# 3(R)",
+            "1375 Square Wave A1"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 41654,
+          "root": 48,
+          "samples": [
+            "0712 Celesta F# 3(R)",
+            "1375 Square Wave A1"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 42708,
+          "root": 60,
+          "samples": [
+            "0720 Celesta C 4(R)",
+            "1374 Square Wave A2"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 44629,
+          "root": 72,
+          "samples": [
+            "0718 Celesta C 5(R)",
+            "1373 Square Wave A3"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 43608,
+          "root": 84,
+          "samples": [
+            "0716 Celesta C 6(R)",
+            "1372 Square Wave A4"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 46386,
+          "root": 96,
+          "samples": [
+            "0714 Celesta C 7(R)",
+            "1371 Square Wave A5"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 36312,
+          "root": 108,
+          "samples": [
+            "0714 Celesta C 7(R)",
+            "1371 Square Wave A5"
+          ]
+        }
+      }
+    },
+    "star_theme": {
+      "library": "FluidR3 GM",
+      "source": "Star Theme",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/103",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "1132 Clean F10",
+            "0952 Sweeper C7(L)",
+            "0953 Sweeper C7(R)"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "root": 36,
+          "samples": [
+            "1132 Clean F10",
+            "0952 Sweeper C7(L)",
+            "0953 Sweeper C7(R)"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "root": 48,
+          "samples": [
+            "1131 Clean F20",
+            "0952 Sweeper C7(L)",
+            "0953 Sweeper C7(R)"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "root": 60,
+          "samples": [
+            "1128 Clean F50",
+            "0952 Sweeper C7(L)",
+            "0953 Sweeper C7(R)"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "root": 72,
+          "samples": [
+            "1124 Clean F612",
+            "0952 Sweeper C7(L)",
+            "0953 Sweeper C7(R)"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "root": 72,
+          "samples": [
+            "1124 Clean F612",
+            "0952 Sweeper C7(L)",
+            "0953 Sweeper C7(R)"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 34431,
+          "root": 72,
+          "samples": [
+            "1124 Clean F612",
+            "0952 Sweeper C7(L)",
+            "0953 Sweeper C7(R)"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 18868,
+          "root": 72,
+          "samples": [
+            "1124 Clean F612",
+            "0952 Sweeper C7(L)",
+            "0953 Sweeper C7(R)"
+          ]
+        }
+      }
+    },
+    "choir": {
+      "library": "FluidR3 GM",
+      "source": "Ohh Voices",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/053",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "0844 Ohh Voices C 4(L)",
+            "0845 Ohh Voices C 4(R)"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "root": 36,
+          "samples": [
+            "0844 Ohh Voices C 4(L)",
+            "0845 Ohh Voices C 4(R)"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "root": 48,
+          "samples": [
+            "0844 Ohh Voices C 4(L)",
+            "0845 Ohh Voices C 4(R)"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "root": 60,
+          "samples": [
+            "0840 Ohh Voices C 5(L)",
+            "0841 Ohh Voices C 5(R)"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "root": 72,
+          "samples": [
+            "0836 Ohh Voices C 6(L)",
+            "0837 Ohh Voices C 6(R)"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "root": 84,
+          "samples": [
+            "0832 Ohh Voices C 7(L)",
+            "0833 Ohh Voices C 7(R)"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "root": 96,
+          "samples": [
+            "0832 Ohh Voices C 7(L)",
+            "0833 Ohh Voices C 7(R)"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 52744,
+          "root": 96,
+          "samples": [
+            "0832 Ohh Voices C 7(L)",
+            "0833 Ohh Voices C 7(R)"
+          ]
+        }
+      }
+    },
+    "solo_vox": {
+      "library": "FluidR3 GM",
+      "source": "Solo Vox",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/085",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "1120 solo_vox_c2",
+            "1338 Bottle Chiff C7(L)"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "root": 36,
+          "samples": [
+            "1120 solo_vox_c2",
+            "1338 Bottle Chiff C7(L)"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "root": 48,
+          "samples": [
+            "1120 solo_vox_c2",
+            "1338 Bottle Chiff C7(L)"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "root": 60,
+          "samples": [
+            "1119 solo_vox_c3",
+            "1338 Bottle Chiff C7(L)"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "root": 72,
+          "samples": [
+            "1118 solo_vox_c4",
+            "1338 Bottle Chiff C7(L)"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "root": 84,
+          "samples": [
+            "1117 solo_vox_c5",
+            "1338 Bottle Chiff C7(L)"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "root": 96,
+          "samples": [
+            "1116 solo_vox_c6",
+            "1338 Bottle Chiff C7(L)"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 52800,
+          "root": 108,
+          "samples": [
+            "1116 solo_vox_c6",
+            "1338 Bottle Chiff C7(L)"
+          ]
+        }
+      }
+    },
+    "marimba": {
+      "library": "VCSL",
+      "source": "Marimba",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_med_01.wav",
+          "root": 40.97
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_F1_med_01.wav",
+          "root": 40.97
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav",
+          "root": 48.014
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav",
+          "root": 59.03
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 32884,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav",
+          "root": 72.044
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 21197,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav",
+          "root": 83.002
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 24195,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_med_01.wav",
+          "root": 96.008
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 12732,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C6_med_01.wav",
+          "root": 96.008
+        }
+      }
+    },
+    "xylophone": {
+      "library": "FluidR3 GM",
+      "source": "Xylophone · 8–9",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/013",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "take": 8,
+          "samples": [
+            "0850 Xylophone C 8(L)",
+            "0851 Xylophone C 8(R)"
+          ],
+          "root": 96.0
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "take": 8,
+          "samples": [
+            "0850 Xylophone C 8(L)",
+            "0851 Xylophone C 8(R)"
+          ],
+          "root": 96.0
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "take": 8,
+          "samples": [
+            "0850 Xylophone C 8(L)",
+            "0851 Xylophone C 8(R)"
+          ],
+          "root": 96.0
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 35086,
+          "take": 8,
+          "samples": [
+            "0850 Xylophone C 8(L)",
+            "0851 Xylophone C 8(R)"
+          ],
+          "root": 96.0
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 27949,
+          "take": 9,
+          "samples": [
+            "0848 Xylophone F# 8(L)",
+            "0849 Xylophone F# 8(R)"
+          ],
+          "root": 102.0
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 14586,
+          "take": 9,
+          "samples": [
+            "0848 Xylophone F# 8(L)",
+            "0849 Xylophone F# 8(R)"
+          ],
+          "root": 102.0
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 8730,
+          "take": 9,
+          "samples": [
+            "0848 Xylophone F# 8(L)",
+            "0849 Xylophone F# 8(R)"
+          ],
+          "root": 102.0
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 5180,
+          "take": 9,
+          "samples": [
+            "0848 Xylophone F# 8(L)",
+            "0849 Xylophone F# 8(R)"
+          ],
+          "root": 102.0
+        }
+      }
+    },
+    "tubular_glockenspiel": {
+      "library": "VCSL",
+      "source": "Tubular Glockenspiel",
+      "sfz": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel.sfz",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/G0_medium1.wav",
+          "root": 91.32
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/G0_medium1.wav",
+          "root": 91.32
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/G0_medium1.wav",
+          "root": 91.32
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/G0_medium1.wav",
+          "root": 91.32
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/G0_medium1.wav",
+          "root": 91.32
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/G0_medium1.wav",
+          "root": 91.32
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/C1_medium1.wav",
+          "root": 96.0
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 18750,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Tubular Glockenspiel/A1_medium1.wav",
+          "root": 105.0
+        }
+      }
+    },
+    "steel_drums": {
+      "library": "FluidR3 GM",
+      "source": "Steel Drums",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/114",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "0583 Steel Drum F# 5(L)",
+            "0584 Steel Drum F# 5(R)"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "root": 36,
+          "samples": [
+            "0583 Steel Drum F# 5(L)",
+            "0584 Steel Drum F# 5(R)"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 37077,
+          "root": 48,
+          "samples": [
+            "0583 Steel Drum F# 5(L)",
+            "0584 Steel Drum F# 5(R)"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 19050,
+          "root": 60,
+          "samples": [
+            "0583 Steel Drum F# 5(L)",
+            "0584 Steel Drum F# 5(R)"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 10378,
+          "root": 72,
+          "samples": [
+            "0581 Steel Drum C 6(L)",
+            "0582 Steel Drum C 6(R)"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 6023,
+          "root": 84,
+          "samples": [
+            "0577 Steel Drum C 7(L)",
+            "0578 Steel Drum C 7(R)"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 3634,
+          "root": 96,
+          "samples": [
+            "0577 Steel Drum C 7(L)",
+            "0578 Steel Drum C 7(R)"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 2400,
+          "root": 108,
+          "samples": [
+            "0577 Steel Drum C 7(L)",
+            "0578 Steel Drum C 7(R)"
+          ]
+        }
+      }
+    },
+    "kenya_kalimba": {
+      "library": "VCSL",
+      "source": "Kalimba · Kenya",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2.wav",
+          "root": 58.915
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2.wav",
+          "root": 58.915
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 42565,
+          "file": "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2.wav",
+          "root": 58.915
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 23255,
+          "file": "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B2_k8_vl3_rr2.wav",
+          "root": 58.915
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 25234,
+          "file": "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_C#4_k2_vl3_rr2.wav",
+          "root": 73.201
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 6962,
+          "file": "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav",
+          "root": 83.507
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 4081,
+          "file": "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav",
+          "root": 83.507
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 2570,
+          "file": "VCSL-1.2.2-RC/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B4_k15_vl3_rr2.wav",
+          "root": 83.507
+        }
+      }
+    },
+    "musical_glass": {
+      "library": "VCSL",
+      "source": "Rubbed glass",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass1_D#4_Fast_1_main.wav",
+          "root": 75.211
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass1_D#4_Fast_1_main.wav",
+          "root": 75.211
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass1_D#4_Fast_1_main.wav",
+          "root": 75.211
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass1_D#4_Fast_1_main.wav",
+          "root": 75.211
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass1_D#4_Fast_1_main.wav",
+          "root": 75.211
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass3_A#4_Fast_1_Main.wav",
+          "root": 82.576
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass4_D5_Fast_1_Main.wav",
+          "root": 86.12
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass4_D5_Fast_1_Main.wav",
+          "root": 86.12
+        }
+      }
+    },
+    "hand_chime": {
+      "library": "VCSL",
+      "source": "Hand chime",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C3_r01_main.wav",
+          "root": 60.135
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C3_r01_main.wav",
+          "root": 60.135
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C3_r01_main.wav",
+          "root": 60.135
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C3_r01_main.wav",
+          "root": 60.135
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C4_r01_main.wav",
+          "root": 72.008
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C5_r01_main.wav",
+          "root": 84.011
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 41207,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C6_r01_main.wav",
+          "root": 95.982
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 22780,
+          "file": "VCSL-1.2.2-RC/Idiophones/Struck Idiophones/Hand Chimes/sus_C6_r01_main.wav",
+          "root": 95.982
+        }
+      }
+    },
+    "tinker_bell": {
+      "library": "FluidR3 GM",
+      "source": "Tinker Bell",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/112",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 49770,
+          "root": 24,
+          "samples": [
+            "0077 tinker bell"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 38380,
+          "root": 36,
+          "samples": [
+            "0077 tinker bell"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 27634,
+          "root": 48,
+          "samples": [
+            "0077 tinker bell"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 17397,
+          "root": 60,
+          "samples": [
+            "0077 tinker bell"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 9913,
+          "root": 72,
+          "samples": [
+            "0077 tinker bell"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 5917,
+          "root": 84,
+          "samples": [
+            "0077 tinker bell"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 3881,
+          "root": 96,
+          "samples": [
+            "0077 tinker bell"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 2532,
+          "root": 108,
+          "samples": [
+            "0077 tinker bell"
+          ]
+        }
+      }
+    },
+    "village_bell": {
+      "library": "FluidR3 GM",
+      "source": "Church Bell",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "008/014",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "root": 36,
+          "samples": [
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "root": 48,
+          "samples": [
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "root": 60,
+          "samples": [
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "root": 72,
+          "samples": [
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "root": 84,
+          "samples": [
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 32292,
+          "root": 96,
+          "samples": [
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 38732,
+          "root": 108,
+          "samples": [
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)",
+            "1342 Tubular Bells C7(L)",
+            "1343 Tubular Bells C7(R)"
+          ]
+        }
+      }
+    },
+    "banjo": {
+      "library": "FluidR3 GM",
+      "source": "Banjo",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/105",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "0480 Banjo 1"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 44700,
+          "root": 36,
+          "samples": [
+            "0480 Banjo 1"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 32196,
+          "root": 48,
+          "samples": [
+            "0480 Banjo 1"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 37388,
+          "root": 60,
+          "samples": [
+            "0478 Banjo 3"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 18078,
+          "root": 72,
+          "samples": [
+            "0476 Banjo 5"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 11313,
+          "root": 84,
+          "samples": [
+            "0475 Banjo 6"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 6486,
+          "root": 96,
+          "samples": [
+            "0475 Banjo 6"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 4025,
+          "root": 108,
+          "samples": [
+            "0475 Banjo 6"
+          ]
+        }
+      }
+    },
+    "steel_string_guitar": {
+      "library": "FluidR3 GM",
+      "source": "Steel String Guitar",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/025",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "root": 24,
+          "samples": [
+            "0901 Steel E3"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "root": 36,
+          "samples": [
+            "0901 Steel E3"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "root": 48,
+          "samples": [
+            "0900 Steel A3"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "root": 60,
+          "samples": [
+            "0897 Steel B4"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 31759,
+          "root": 72,
+          "samples": [
+            "0894 Steel B6"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 20945,
+          "root": 84,
+          "samples": [
+            "0513 Extension"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 21102,
+          "root": 96,
+          "samples": [
+            "0513 Extension"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 26299,
+          "root": 108,
+          "samples": [
+            "0513 Extension"
+          ]
+        }
+      }
+    },
+    "hollow_body_guitar": {
+      "library": "Karoryfer",
+      "source": "Emily Guitar · p",
+      "sfz": "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/emily_basic.sfz",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/db2_p_rr1.wav",
+          "root": 36.824
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/db2_p_rr1.wav",
+          "root": 36.824
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/c3_p_rr1.wav",
+          "root": 48.045
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/c4_p_rr1.wav",
+          "root": 59.958
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/c5_p_rr1.wav",
+          "root": 72.004
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/d6_p_rr1.wav",
+          "root": 86.031
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 34057,
+          "file": "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/d6_p_rr1.wav",
+          "root": 86.031
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 18090,
+          "file": "Karoryfer/Karoryfer.Emilyguitar.v1.001/Emilyguitar/notes/d6_p_rr1.wav",
+          "root": 86.031
+        }
+      }
+    },
+    "upright_bass": {
+      "library": "Touhou",
+      "source": "Acoustic Bass",
+      "file": "Touhou/Touhou.sf2",
+      "program": "000/032",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 50243,
+          "root": 24,
+          "samples": [
+            "0921 Acou. Bass 1"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 50369,
+          "root": 36,
+          "samples": [
+            "0921 Acou. Bass 1"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 50056,
+          "root": 48,
+          "samples": [
+            "0922 Acou. Bass 2"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 50107,
+          "root": 60,
+          "samples": [
+            "0922 Acou. Bass 2"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 50196,
+          "root": 72,
+          "samples": [
+            "0922 Acou. Bass 2"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 50197,
+          "root": 84,
+          "samples": [
+            "0922 Acou. Bass 2"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 50208,
+          "root": 96,
+          "samples": [
+            "0922 Acou. Bass 2"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 50329,
+          "root": 108,
+          "samples": [
+            "0922 Acou. Bass 2"
+          ]
+        }
+      }
+    },
+    "picked_bass_vi": {
+      "library": "Karoryfer",
+      "source": "Picked Bass VI · Linguine 1",
+      "sfz": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/linguine.sfz",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db2_vl1_rr1.wav",
+          "root": 24.933
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db3_vl1_rr1.wav",
+          "root": 37.044
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db4_vl1_rr1.wav",
+          "root": 48.996
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db5_vl1_rr1.wav",
+          "root": 61.104
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db6_vl1_rr1.wav",
+          "root": 72.989
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 38022,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db6_vl1_rr1.wav",
+          "root": 72.989
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 19588,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db6_vl1_rr1.wav",
+          "root": 72.989
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 10775,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/linguine/db6_vl1_rr1.wav",
+          "root": 72.989
+        }
+      }
+    },
+    "fingered_bass_vi": {
+      "library": "Karoryfer",
+      "source": "Fingered Bass VI · Fetuccine 2",
+      "sfz": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/fetuccine.sfz",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/e2_vl2_rr1.wav",
+          "root": 27.957
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db3_vl2_rr1.wav",
+          "root": 36.969
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db4_vl2_rr1.wav",
+          "root": 48.937
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db5_vl2_rr1.wav",
+          "root": 61.001
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db6_vl2_rr1.wav",
+          "root": 72.993
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 38387,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db6_vl2_rr1.wav",
+          "root": 72.993
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 19793,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db6_vl2_rr1.wav",
+          "root": 72.993
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 11024,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/fetuccine/db6_vl2_rr1.wav",
+          "root": 72.993
+        }
+      }
+    },
+    "muted_bass": {
+      "library": "Karoryfer",
+      "source": "Muted bass",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db2_vl2_rr1.wav",
+          "root": 24.98
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db3_vl2_rr1.wav",
+          "root": 36.934
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 39270,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db4_vl2_rr1.wav",
+          "root": 48.98
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 33791,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db5_vl2_rr1.wav",
+          "root": 60.968
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 33781,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db6_vl2_rr1.wav",
+          "root": 73.088
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 17433,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db6_vl2_rr1.wav",
+          "root": 73.088
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 9345,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db6_vl2_rr1.wav",
+          "root": 73.088
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 5330,
+          "file": "Karoryfer/Karoryfer.Pastabass.v1.101/Pastabass/samples/tagliatelle/db6_vl2_rr1.wav",
+          "root": 73.088
+        }
+      }
+    },
+    "slap_bass": {
+      "library": "Karoryfer",
+      "source": "Fashion Bass · f",
+      "sfz": "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/fashionbass.sfz",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/c1_f_rr1.wav",
+          "root": 24.557
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/b1_f_rr1.wav",
+          "root": 35.118
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/b2_f_rr1.wav",
+          "root": 47.018
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/d4_f_rr1.wav",
+          "root": 62.009
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52213,
+          "file": "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/a4_f_rr1.wav",
+          "root": 68.923
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 26752,
+          "file": "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/a4_f_rr1.wav",
+          "root": 68.923
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 14022,
+          "file": "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/a4_f_rr1.wav",
+          "root": 68.923
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 7611,
+          "file": "Karoryfer/Karoryfer.Fashionbass.v1.001/Fashionbass/notes/a4_f_rr1.wav",
+          "root": 68.923
+        }
+      }
+    },
+    "fretless_synth_bass": {
+      "library": "FluidR3 GM",
+      "source": "Fretless Bass · Synth",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/035",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "take": 1,
+          "samples": [
+            "1324 Fretless E1"
+          ],
+          "root": 27.96,
+          "loopSeconds": [
+            3.108042,
+            3.132396
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "take": 1,
+          "samples": [
+            "1324 Fretless E1"
+          ],
+          "root": 27.96,
+          "loopSeconds": [
+            3.108042,
+            3.132396
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "take": 2,
+          "samples": [
+            "1323 Fretless G1"
+          ],
+          "root": 31.03,
+          "loopSeconds": [
+            2.882604,
+            2.943938
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "take": 3,
+          "samples": [
+            "1322 Fretless A#1"
+          ],
+          "root": 34.0,
+          "loopSeconds": [
+            1.899542,
+            1.916708
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "take": 4,
+          "samples": [
+            "1321 Fretless D2"
+          ],
+          "root": 38.14,
+          "loopSeconds": [
+            1.823208,
+            1.836708
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "take": 4,
+          "samples": [
+            "1321 Fretless D2"
+          ],
+          "root": 38.14,
+          "loopSeconds": [
+            1.823208,
+            1.836708
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "take": 4,
+          "samples": [
+            "1321 Fretless D2"
+          ],
+          "root": 38.14,
+          "loopSeconds": [
+            1.823208,
+            1.836708
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 52800,
+          "take": 4,
+          "samples": [
+            "1321 Fretless D2"
+          ],
+          "root": 38.14,
+          "loopSeconds": [
+            1.823208,
+            1.836708
+          ]
+        }
+      }
+    },
+    "plucked_cello": {
+      "library": "Karoryfer",
+      "source": "Plucked cello",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C1_2.wav",
+          "root": 36.183
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C1_2.wav",
+          "root": 36.183
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C2_2.wav",
+          "root": 47.819
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 29083,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C3_2.wav",
+          "root": 59.954
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 11183,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C4_2.wav",
+          "root": 72.02
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 6192,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C4_2.wav",
+          "root": 72.02
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 3696,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C4_2.wav",
+          "root": 72.02
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 2498,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/pizzcato/C4_2.wav",
+          "root": 72.02
+        }
+      }
+    },
+    "bowed_cello": {
+      "library": "Karoryfer",
+      "source": "Bowed cello",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C1_mf_d.wav",
+          "root": 36.038
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C1_mf_d.wav",
+          "root": 36.038
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C2_mf_d.wav",
+          "root": 47.917
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C3_mf_d.wav",
+          "root": 59.978
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C4_mf_d.wav",
+          "root": 72.002
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C5_mf_d.wav",
+          "root": 84.06
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C5_mf_d.wav",
+          "root": 84.06
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 39768,
+          "file": "Karoryfer/Karoryfer_Bigcat_cello.v1.001/Karoryfer_Bigcat_cello/Samples/sus/C5_mf_d.wav",
+          "root": 84.06
+        }
+      }
+    },
+    "alto_recorder": {
+      "library": "VCSL",
+      "source": "Baroque Alto Recorder · Staccato",
+      "sfz": "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder - Staccato.sfz",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 11280,
+          "file": "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_F#3_rr1_Main.wav",
+          "root": 66.18
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 11280,
+          "file": "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_F#3_rr1_Main.wav",
+          "root": 66.18
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 11280,
+          "file": "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_F#3_rr1_Main.wav",
+          "root": 66.18
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 11280,
+          "file": "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_F#3_rr1_Main.wav",
+          "root": 66.18
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 10036,
+          "file": "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_C4_rr1_Main.wav",
+          "root": 71.98
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 11039,
+          "file": "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_C5_rr1_Main.wav",
+          "root": 83.97
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 6590,
+          "file": "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_E5_rr1_Main.wav",
+          "root": 87.99
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 3295,
+          "file": "VCSL-1.2.2-RC/Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_E5_rr1_Main.wav",
+          "root": 87.99
+        }
+      }
+    },
+    "ocarina": {
+      "library": "FluidR3 GM",
+      "source": "Ocarina",
+      "file": "FluidR3-GM/FluidR3_GM.sf2",
+      "program": "000/079",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 51569,
+          "root": 24,
+          "samples": [
+            "1328 OcarE1"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 51686,
+          "root": 36,
+          "samples": [
+            "1328 OcarE1"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 51782,
+          "root": 48,
+          "samples": [
+            "1328 OcarE1"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 51919,
+          "root": 60,
+          "samples": [
+            "1327 OcarD2"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 51997,
+          "root": 72,
+          "samples": [
+            "1326 OcarE3"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 51518,
+          "root": 84,
+          "samples": [
+            "1326 OcarE3"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 51945,
+          "root": 96,
+          "samples": [
+            "1325 OcarA4"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 51964,
+          "root": 108,
+          "samples": [
+            "1325 OcarA4"
+          ]
+        }
+      }
+    },
+    "tenor_sax": {
+      "library": "VCSL",
+      "source": "Tenor Saxophone · Staccato",
+      "sfz": "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone - Staccato.sfz",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 11280,
+          "file": "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#1_vl2_rr1.wav",
+          "root": 43.9
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 11280,
+          "file": "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_G#1_vl2_rr1.wav",
+          "root": 43.9
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 11280,
+          "file": "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C2_vl2_rr1.wav",
+          "root": 47.85
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 10651,
+          "file": "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C3_vl1_rr4.wav",
+          "root": 59.96
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 10982,
+          "file": "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_A#3_vl1_rr3.wav",
+          "root": 70.04
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 10261,
+          "file": "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_C5_vl1_rr4.wav",
+          "root": 83.98
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 7099,
+          "file": "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E5_vl2_rr1.wav",
+          "root": 88.02
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 3550,
+          "file": "VCSL-1.2.2-RC/Aerophones/Reed Aerophones/Tenor Saxophone/Staccato/BrettTenor_Staccato_Main_E5_vl2_rr1.wav",
+          "root": 88.02
+        }
+      }
+    },
+    "baritone_sax": {
+      "library": "Karoryfer",
+      "source": "Baritone Sax · Expressive",
+      "sfz": "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Programs/2-solo-poly.sfz",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/db1_looped_f.wav",
+          "root": 37.006,
+          "loopSeconds": [
+            1.110181,
+            4.3178
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/db1_looped_f.wav",
+          "root": 37.006,
+          "loopSeconds": [
+            1.110181,
+            4.3178
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/c2_looped_f.wav",
+          "root": 48.005,
+          "loopSeconds": [
+            1.988367,
+            7.642925
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/c3_looped_f.wav",
+          "root": 60.02,
+          "loopSeconds": [
+            1.505057,
+            9.832018
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/ab3_looped_f.wav",
+          "root": 67.995,
+          "loopSeconds": [
+            1.458231,
+            11.733333
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/ab3_looped_f.wav",
+          "root": 67.995,
+          "loopSeconds": [
+            1.458231,
+            11.733333
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/ab3_looped_f.wav",
+          "root": 67.995,
+          "loopSeconds": [
+            1.458231,
+            11.733333
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 52800,
+          "file": "Karoryfer/Karoryfer.Bear_Sax.v1.004/Bear_Sax/Samples/ab3_looped_f.wav",
+          "root": 67.995,
+          "loopSeconds": [
+            1.458231,
+            11.733333
+          ]
+        }
+      }
+    },
+    "zunpet": {
+      "library": "Touhou",
+      "source": "Romantic Tp",
+      "file": "Touhou/Touhou.sf2",
+      "program": "000/056",
+      "octaves": {
+        "c1": {
+          "midi": 24,
+          "frames": 50837,
+          "root": 24,
+          "samples": [
+            "1314 Romantic_Tp_67"
+          ]
+        },
+        "c2": {
+          "midi": 36,
+          "frames": 51744,
+          "root": 36,
+          "samples": [
+            "1314 Romantic_Tp_67"
+          ]
+        },
+        "c3": {
+          "midi": 48,
+          "frames": 51515,
+          "root": 48,
+          "samples": [
+            "1314 Romantic_Tp_67"
+          ]
+        },
+        "c4": {
+          "midi": 60,
+          "frames": 51398,
+          "root": 60,
+          "samples": [
+            "1314 Romantic_Tp_67"
+          ]
+        },
+        "c5": {
+          "midi": 72,
+          "frames": 51543,
+          "root": 72,
+          "samples": [
+            "1312 Romantic_Tp_72"
+          ]
+        },
+        "c6": {
+          "midi": 84,
+          "frames": 51941,
+          "root": 84,
+          "samples": [
+            "1308 Romantic_Tp_86"
+          ]
+        },
+        "c7": {
+          "midi": 96,
+          "frames": 51920,
+          "root": 96,
+          "samples": [
+            "1307 Romantic_Tp_93"
+          ]
+        },
+        "c8": {
+          "midi": 108,
+          "frames": 51801,
+          "root": 108,
+          "samples": [
+            "1306 Romantic_Tp_98"
+          ]
+        }
+      }
+    }
+  }
+}

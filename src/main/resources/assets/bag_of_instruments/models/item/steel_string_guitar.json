@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/steel_string_guitar_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -172.321,
+        26.553,
+        136.516
+      ],
+      "scale": [
+        0.898,
+        0.898,
+        0.898
+      ],
+      "translation": [
+        -0.306,
+        0.34,
+        -4.477
+      ]
+    }
+  }
+}

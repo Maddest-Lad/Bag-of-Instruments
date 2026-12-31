@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/banjo_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -172.321,
+        26.553,
+        136.516
+      ],
+      "scale": [
+        0.905,
+        0.905,
+        0.905
+      ],
+      "translation": [
+        -0.107,
+        0.343,
+        -4.111
+      ]
+    }
+  }
+}

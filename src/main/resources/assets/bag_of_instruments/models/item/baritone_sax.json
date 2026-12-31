@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/baritone_sax_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -36.595,
+        -48.167,
+        -19.793
+      ],
+      "scale": [
+        0.757,
+        0.757,
+        0.757
+      ],
+      "translation": [
+        -0.938,
+        -0.301,
+        -3.965
+      ]
+    }
+  }
+}

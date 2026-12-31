@@ -1,0 +1,6 @@
+{
+  "parent": "bag_of_instruments:item/keyboard",
+  "textures": {
+    "case": "bag_of_instruments:item/clavinet"
+  }
+}

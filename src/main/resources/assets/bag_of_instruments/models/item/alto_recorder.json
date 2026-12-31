@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/alto_recorder_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        10.278,
+        -27.656,
+        46.427
+      ],
+      "scale": [
+        1.123,
+        1.123,
+        1.123
+      ],
+      "translation": [
+        -0.315,
+        0.363,
+        -4.322
+      ]
+    }
+  }
+}

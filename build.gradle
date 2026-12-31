@@ -1,0 +1,179 @@
+// SPDX-License-Identifier: GPL-3.0-only
+
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.142'
+    id 'com.diffplug.spotless' version '8.12.0'
+    id 'net.ltgt.errorprone' version '5.2.0'
+}
+
+group = 'dev.bagofinstruments'
+version = '0.1.0'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// Tests the oldest supported NeoForge and Immersive Melodies versions.
+def minimum = project.hasProperty('minimum')
+
+repositories {
+    mavenCentral()
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+}
+
+dependencies {
+    // Modrinth identifies each release by an ID, so the version is given in a comment.
+    def melodies = 'maven.modrinth:immersive-melodies:crGElCJr' // 0.8.6
+    def oldestMelodies = 'maven.modrinth:immersive-melodies:5Lld5obZ' // 0.8.2
+    implementation minimum ? oldestMelodies : melodies
+    errorprone 'com.google.errorprone:error_prone_core:2.54.0'
+}
+
+sourceSets {
+    gameTest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+configurations.gameTestImplementation.extendsFrom configurations.implementation
+
+def smoke = project.hasProperty('smoke')
+// Minecraft can close normally after a failed check, so require a success marker.
+def smokeResult = layout.buildDirectory.file('verification/client-smoke.txt').get().asFile
+neoForge {
+    version = minimum ? '21.1.181' : '21.1.265'
+    addModdingDependenciesTo sourceSets.gameTest
+    mods {
+        bag_of_instruments {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.gameTest
+        }
+    }
+    runs {
+        gameTestServer {
+            type = 'gameTestServer'
+            sourceSet = sourceSets.gameTest
+            gameDirectory = project.file(minimum ? 'run/minimum-server' : 'run/gametest')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'bag_of_instruments'
+        }
+        client {
+            client()
+            sourceSet = sourceSets.gameTest
+            gameDirectory = project.file(minimum ? 'run/minimum-client' : 'run/client')
+            if (smoke) systemProperty 'bag.smokeResult', smokeResult.absolutePath
+        }
+    }
+}
+if (smoke) {
+    tasks.named('runClient') {
+        // If the mod fails to load, the client stays on the error screen.
+        timeout = java.time.Duration.ofMinutes(5)
+        doFirst {
+            smokeResult.parentFile.mkdirs()
+            smokeResult.text = 'pending'
+        }
+        doLast {
+            if (smokeResult.text.trim() != 'passed')
+                throw new GradleException('The client check did not finish. See BAG SMOKE in the console.')
+        }
+    }
+}
+
+// Generates the names, sound events and item tag from instruments.json.
+def instrumentList = file('instruments.json')
+def generatedResources = layout.buildDirectory.dir('generated/instrumentResources')
+def generateInstruments = tasks.register('generateInstruments') {
+    inputs.file(instrumentList)
+    outputs.dir(generatedResources)
+    doLast {
+        def modId = 'bag_of_instruments'
+        def outputDir = generatedResources.get().asFile
+        def writeJson = { path, value ->
+            def file = new File(outputDir, path)
+            file.parentFile.mkdirs()
+            file.setText(JsonOutput.prettyPrint(JsonOutput.toJson(value)) + '\n', 'UTF-8')
+        }
+
+        def instruments = new JsonSlurper().parse(instrumentList, 'UTF-8')
+        def names = [('itemGroup.' + modId): 'Bag of Instruments']
+        def sounds = [:]
+        instruments.each { instrument ->
+            def id = instrument.id
+            if (!id || !instrument.name || !instrument.basedOn || !instrument.sustain)
+                throw new GradleException("An instrument needs an id, name, basedOn and sustain: $instrument")
+            if (names.put('item.' + modId + '.' + id, instrument.name))
+                throw new GradleException("Duplicate instrument: $id")
+            (1..8).each { octave ->
+                def sample = [name: "$modId:instruments/$id/c$octave", attenuation_distance: 32] // blocks
+                sounds[id + '.c' + octave] = [sounds: [sample]]
+            }
+        }
+        writeJson("assets/$modId/lang/en_us.json", names)
+        writeJson("assets/$modId/sounds.json", sounds)
+        writeJson('data/immersive_melodies/tags/item/instruments.json',
+            [replace: false, values: instruments.collect { "$modId:$it.id" }])
+    }
+}
+
+processResources {
+    from(generateInstruments)
+    from(instrumentList) { into 'META-INF/bag_of_instruments' }
+    from('LICENSE')
+    from('CREDITS.md')
+    from('licenses') { into 'licenses' }
+    def modVersion = project.version
+    inputs.property 'version', modVersion
+    filesMatching('META-INF/neoforge.mods.toml') { expand(version: modVersion) }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.errorprone {
+        enabled = name == 'compileJava'
+        // Items and registry keys are compared by identity throughout Minecraft code.
+        disable('ReferenceEquality', 'FutureReturnValueIgnored')
+    }
+}
+
+spotless {
+    java {
+        target 'src/*/java/**/*.java'
+        lineEndings = com.diffplug.spotless.LineEnding.UNIX
+        palantirJavaFormat('2.103.0')
+        removeUnusedImports()
+        trimTrailingWhitespace()
+        endWithNewline()
+    }
+}
+
+// Every instrument needs a credit and a sample for each octave.
+def checkInstruments = tasks.register('checkInstruments') {
+    def samples = fileTree('src/main/resources/assets/bag_of_instruments/sounds/instruments')
+    def credits = file('CREDITS.md')
+    inputs.files(instrumentList, samples, credits)
+    outputs.upToDateWhen { true }
+    doLast {
+        def instruments = new JsonSlurper().parse(instrumentList, 'UTF-8')
+        def expected = instruments.collectMany { instrument ->
+            (1..8).collect { octave -> instrument.id + '/c' + octave + '.ogg' }
+        }
+        def found = []
+        def problems = []
+        samples.visit { sample ->
+            if (sample.directory) return
+            found << sample.path
+            if (!sample.file.withInputStream { it.readNBytes(4) == 'OggS'.bytes })
+                problems << "Not an Ogg file: $sample.path"
+        }
+        problems += (expected - found).collect { "Missing sample: $it" }
+        problems += (found - expected).collect { "Sample without an instrument: $it" }
+        def creditText = credits.getText('UTF-8')
+        problems += instruments*.name.findAll { !creditText.contains(it) }.collect { "Missing credit: $it" }
+        if (problems) throw new GradleException(problems.join('\n'))
+    }
+}
+tasks.named('check') { dependsOn checkInstruments, 'compileGameTestJava' }

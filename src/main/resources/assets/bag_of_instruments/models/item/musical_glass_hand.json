@@ -1,0 +1,435 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/musical_glass"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        51,
+        -35,
+        9
+      ],
+      "translation": [
+        1,
+        0.7,
+        -1.3
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        51,
+        -35,
+        9
+      ],
+      "translation": [
+        1,
+        0.7,
+        -1.3
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -155,
+        29,
+        -180
+      ],
+      "scale": [
+        1.135,
+        1.135,
+        1.135
+      ],
+      "translation": [
+        0,
+        -0.285,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        0.705,
+        0.705,
+        0.705
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Foot",
+      "from": [
+        5.375,
+        2.75,
+        5.375
+      ],
+      "to": [
+        10.625,
+        3.625,
+        10.625
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            3,
+            11,
+            6
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            11,
+            3,
+            14,
+            6
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4,
+            6,
+            4.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4,
+            6,
+            4.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4,
+            6,
+            4.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4,
+            6,
+            4.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Stem",
+      "from": [
+        7.125,
+        3.625,
+        7.125
+      ],
+      "to": [
+        8.875,
+        7.125,
+        8.875
+      ],
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            4,
+            7,
+            6
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            4,
+            7,
+            6
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            4,
+            7,
+            6
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            6,
+            4,
+            7,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "name": "Cup base",
+      "from": [
+        5.375,
+        7.125,
+        5.375
+      ],
+      "to": [
+        10.625,
+        8,
+        10.625
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            4,
+            3,
+            7
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            6,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            6,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            6,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            6,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Amethyst",
+      "from": [
+        4.5,
+        8,
+        4.5
+      ],
+      "to": [
+        11.5,
+        12.375,
+        11.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            0,
+            12,
+            2.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            0,
+            16,
+            2.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            0,
+            16,
+            2.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            0,
+            16,
+            2.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Lip",
+      "from": [
+        4.5,
+        12.375,
+        4.5
+      ],
+      "to": [
+        11.5,
+        13.25,
+        11.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            4,
+            0,
+            8,
+            4
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            2.5,
+            12,
+            3
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            2.5,
+            16,
+            3
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            2.5,
+            16,
+            3
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            2.5,
+            16,
+            3
+          ]
+        }
+      }
+    }
+  ]
+}

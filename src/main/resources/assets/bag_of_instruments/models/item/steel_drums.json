@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/steel_drums_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -44,
+        -33,
+        0
+      ],
+      "scale": [
+        1.07,
+        1.07,
+        1.07
+      ],
+      "translation": [
+        0,
+        0,
+        -6.81
+      ]
+    }
+  }
+}

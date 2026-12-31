@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/ocarina_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -40.02,
+        -17.093,
+        -15.547
+      ],
+      "scale": [
+        1.209,
+        1.209,
+        1.209
+      ],
+      "translation": [
+        0.116,
+        0.399,
+        -6.773
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/plucked_cello_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        178.026,
+        30.111,
+        155.154
+      ],
+      "scale": [
+        0.715,
+        0.715,
+        0.715
+      ],
+      "translation": [
+        -0.611,
+        0,
+        -4.362
+      ]
+    }
+  }
+}

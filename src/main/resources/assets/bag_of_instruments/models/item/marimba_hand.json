@@ -1,0 +1,806 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/marimba"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        37,
+        -35,
+        -2
+      ],
+      "translation": [
+        0.5,
+        1,
+        -2.1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        37,
+        -35,
+        -2
+      ],
+      "translation": [
+        0.5,
+        1,
+        -2.1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -145,
+        25,
+        -180
+      ],
+      "scale": [
+        0.918,
+        0.918,
+        0.918
+      ],
+      "translation": [
+        0.388,
+        -1.298,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "scale": [
+        0.493,
+        0.493,
+        0.493
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Soundboard",
+      "from": [
+        0.5,
+        8.5,
+        6
+      ],
+      "to": [
+        15.5,
+        9.5,
+        10
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            7.5,
+            2
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            7.5,
+            0,
+            15,
+            0.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            7.5,
+            0.5,
+            15,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            9.5,
+            5,
+            11.5,
+            5.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            9.5,
+            5,
+            11.5,
+            5.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 1",
+      "from": [
+        12.5,
+        9.5,
+        4
+      ],
+      "to": [
+        15.5,
+        10.5,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            7.5,
+            1,
+            9,
+            5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            9,
+            1,
+            10.5,
+            5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            11.5,
+            5,
+            13,
+            5.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            1.5,
+            8.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            2,
+            4,
+            2.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tube 1",
+      "from": [
+        13.5,
+        5.5,
+        6
+      ],
+      "to": [
+        15.5,
+        8.5,
+        8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            4,
+            5.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3,
+            4,
+            4.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3,
+            4,
+            4.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3,
+            4,
+            4.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3,
+            4,
+            4.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 2",
+      "from": [
+        9.5,
+        9.5,
+        4
+      ],
+      "to": [
+        12.5,
+        10.5,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            10.5,
+            1,
+            12,
+            5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            1,
+            13.5,
+            5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            6,
+            1.5,
+            6.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            6.5,
+            1.5,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            2.5,
+            4,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tube 2",
+      "from": [
+        10.5,
+        5.5,
+        6
+      ],
+      "to": [
+        12.5,
+        8.5,
+        8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            4,
+            5.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3,
+            4,
+            4.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3,
+            4,
+            4.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3,
+            4,
+            4.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            3,
+            4,
+            4.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 3",
+      "from": [
+        6.5,
+        9.5,
+        4
+      ],
+      "to": [
+        9.5,
+        10.5,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            13.5,
+            1,
+            15,
+            4.5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            13.5,
+            4.5,
+            15,
+            8
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            11.5,
+            5,
+            13,
+            5.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            1.5,
+            8.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            4,
+            2,
+            7.5,
+            2.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tube 3",
+      "from": [
+        7.5,
+        6.5,
+        6
+      ],
+      "to": [
+        9.5,
+        8.5,
+        8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            4,
+            5.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            7,
+            1,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            7,
+            2,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            7,
+            2,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            7,
+            2,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 4",
+      "from": [
+        3.5,
+        9.5,
+        5
+      ],
+      "to": [
+        6.5,
+        10.5,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            4,
+            2.5,
+            5.5,
+            5.5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            5.5,
+            2.5,
+            7,
+            5.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            6,
+            1.5,
+            6.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            6.5,
+            1.5,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            3,
+            3,
+            3.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tube 4",
+      "from": [
+        4.5,
+        6.5,
+        6
+      ],
+      "to": [
+        6.5,
+        8.5,
+        8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            4,
+            5.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            7,
+            1,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            7,
+            2,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            7,
+            2,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            1,
+            7,
+            2,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bar 5",
+      "from": [
+        0.5,
+        9.5,
+        5
+      ],
+      "to": [
+        3.5,
+        10.5,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            3.5,
+            1.5,
+            6
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            3.5,
+            3,
+            6
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            11.5,
+            5,
+            13,
+            5.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            1.5,
+            8.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            7,
+            5,
+            9.5,
+            5.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tube 5",
+      "from": [
+        1.5,
+        7.5,
+        6
+      ],
+      "to": [
+        3.5,
+        8.5,
+        8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            4,
+            5.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0.5,
+            16,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0.5,
+            16,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0.5,
+            16,
+            1
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/hand_chime"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        11,
+        155,
+        -11
+      ],
+      "translation": [
+        0.3,
+        2.8,
+        -8.4
+      ],
+      "scale": [
+        0.91,
+        0.91,
+        0.91
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        11,
+        155,
+        -11
+      ],
+      "translation": [
+        0.3,
+        2.8,
+        -8.4
+      ],
+      "scale": [
+        0.91,
+        0.91,
+        0.91
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        -8,
+        -29,
+        -38
+      ],
+      "translation": [
+        3.15,
+        -0.05,
+        0.1
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -8,
+        -29,
+        -38
+      ],
+      "translation": [
+        3.15,
+        -0.05,
+        0.1
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -175.761,
+        23.347,
+        -156.574
+      ],
+      "scale": [
+        1.066,
+        1.066,
+        1.066
+      ],
+      "translation": [
+        -0.578,
+        -0.229,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -180,
+        0,
+        -158
+      ],
+      "scale": [
+        0.536,
+        0.536,
+        0.536
+      ],
+      "translation": [
+        -0.217,
+        1.912,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Grip",
+      "from": [
+        6.25,
+        1.4375,
+        7.125
+      ],
+      "to": [
+        9.75,
+        5.8125,
+        9.75
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            10.5,
+            2.5,
+            12
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            5.5,
+            2.5,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            5.5,
+            2.5,
+            8
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            8,
+            2,
+            10.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            8,
+            2,
+            10.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Brass hinge",
+      "from": [
+        5.375,
+        5.8125,
+        7.125
+      ],
+      "to": [
+        10.625,
+        7.5625,
+        9.75
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            4,
+            3.5,
+            5.5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            0,
+            4.5,
+            1.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            1.5,
+            4.5,
+            2.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            2.5,
+            4.5,
+            3.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            7,
+            4,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            7,
+            4,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tine",
+      "from": [
+        9.75,
+        7.5625,
+        7.125
+      ],
+      "to": [
+        10.625,
+        14.5625,
+        9.75
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            11,
+            3,
+            12.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            4,
+            0.5,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            0.5,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            1.5,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            1.5,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "name": "Tine",
+      "from": [
+        5.375,
+        7.5625,
+        7.125
+      ],
+      "to": [
+        6.25,
+        14.5625,
+        9.75
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            11,
+            3,
+            12.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            12,
+            0.5,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            8,
+            0.5,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            1.5,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            1.5,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "name": "Lever",
+      "from": [
+        7.125,
+        7.5625,
+        7.125
+      ],
+      "to": [
+        8.875,
+        10.1875,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            5.5,
+            3.5,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            12,
+            1.5,
+            13.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            12.5,
+            3,
+            14
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            12.5,
+            3,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "name": "Felt striker",
+      "from": [
+        7.125,
+        10.1875,
+        6.25
+      ],
+      "to": [
+        8.875,
+        12.8125,
+        8.875
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0.5,
+            13.5,
+            1.5,
+            15
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            12,
+            2.5,
+            13.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            1.5,
+            13.5,
+            2.5,
+            15
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            2.5,
+            9.5,
+            3.5,
+            11
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            8,
+            3.5,
+            9.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            2,
+            8,
+            3.5,
+            9.5
+          ]
+        }
+      }
+    }
+  ]
+}

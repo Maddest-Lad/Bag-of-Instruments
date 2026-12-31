@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/tubular_glockenspiel_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -46,
+        -25,
+        0
+      ],
+      "scale": [
+        0.918,
+        0.918,
+        0.918
+      ],
+      "translation": [
+        -0.388,
+        -0.598,
+        -4.333
+      ]
+    }
+  }
+}

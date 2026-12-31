@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/hand_chime_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -4.239,
+        -23.347,
+        23.426
+      ],
+      "scale": [
+        1.066,
+        1.066,
+        1.066
+      ],
+      "translation": [
+        0.578,
+        -0.229,
+        -3.903
+      ]
+    }
+  }
+}

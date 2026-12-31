@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/musical_glass_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -25,
+        -29,
+        0
+      ],
+      "scale": [
+        1.135,
+        1.135,
+        1.135
+      ],
+      "translation": [
+        0,
+        -0.285,
+        -6.189
+      ]
+    }
+  }
+}

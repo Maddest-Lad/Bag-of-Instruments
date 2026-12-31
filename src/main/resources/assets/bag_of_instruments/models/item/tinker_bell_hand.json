@@ -1,0 +1,455 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/tinker_bell"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        8,
+        155,
+        -16
+      ],
+      "translation": [
+        1,
+        1.95,
+        -8.65
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        8,
+        155,
+        -16
+      ],
+      "translation": [
+        1,
+        1.95,
+        -8.65
+      ],
+      "scale": [
+        0.86,
+        0.86,
+        0.86
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        -2,
+        -29,
+        0
+      ],
+      "translation": [
+        -0.1,
+        -6.1,
+        0.3
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -2,
+        -29,
+        0
+      ],
+      "translation": [
+        -0.1,
+        -6.1,
+        0.3
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -169.874,
+        31.732,
+        -160.037
+      ],
+      "scale": [
+        1.245,
+        1.245,
+        1.245
+      ],
+      "translation": [
+        1.355,
+        0.449,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        90,
+        72,
+        -90
+      ],
+      "scale": [
+        0.651,
+        0.651,
+        0.651
+      ],
+      "translation": [
+        0.623,
+        2,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Skirt",
+      "from": [
+        4.5,
+        3.1875,
+        4.5
+      ],
+      "to": [
+        11.5,
+        4.9375,
+        11.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            4,
+            0,
+            8,
+            4
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            0,
+            12,
+            1
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            0,
+            12,
+            1
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            0,
+            12,
+            1
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            0,
+            12,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bell",
+      "from": [
+        5.375,
+        4.9375,
+        5.375
+      ],
+      "to": [
+        10.625,
+        9.3125,
+        10.625
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            12,
+            0,
+            15,
+            3
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            1,
+            11,
+            3.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            11,
+            3,
+            14,
+            5.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            11,
+            3,
+            14,
+            5.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            11,
+            3,
+            14,
+            5.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Clapper",
+      "from": [
+        7.125,
+        2.3125,
+        7.125
+      ],
+      "to": [
+        8.875,
+        3.1875,
+        8.875
+      ],
+      "faces": {
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            11,
+            1,
+            12,
+            2
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            14,
+            3,
+            15,
+            3.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            14,
+            3,
+            15,
+            3.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            14,
+            3,
+            15,
+            3.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            14,
+            3,
+            15,
+            3.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Handle",
+      "from": [
+        7.125,
+        9.3125,
+        7.125
+      ],
+      "to": [
+        8.875,
+        13.6875,
+        8.875
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            11,
+            2,
+            12,
+            3
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            16,
+            2.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            16,
+            2.5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            16,
+            2.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            16,
+            2.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Ribbon",
+      "from": [
+        5.375,
+        10.1875,
+        6.25
+      ],
+      "to": [
+        10.625,
+        11.9375,
+        7.125
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4,
+            6,
+            4.5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            3,
+            4.5,
+            6,
+            5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            8,
+            3.5,
+            11,
+            4.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            4,
+            3,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            2.5,
+            15.5,
+            3.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            2.5,
+            15.5,
+            3.5
+          ]
+        }
+      }
+    }
+  ]
+}

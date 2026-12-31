@@ -1,0 +1,409 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "#texture",
+    "texture": "bag_of_instruments:item/steel_drums"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        16,
+        146,
+        0
+      ],
+      "translation": [
+        0,
+        1.85,
+        -8.95
+      ],
+      "scale": [
+        0.79,
+        0.79,
+        0.79
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        37,
+        -35,
+        -2
+      ],
+      "translation": [
+        0.5,
+        1,
+        -2.1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        37,
+        -35,
+        -2
+      ],
+      "translation": [
+        0.5,
+        1,
+        -2.1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -136,
+        33,
+        -180
+      ],
+      "scale": [
+        1.07,
+        1.07,
+        1.07
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "scale": [
+        0.74,
+        0.74,
+        0.74
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "Skirt",
+      "from": [
+        3,
+        6,
+        3
+      ],
+      "to": [
+        13,
+        9,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            0,
+            0,
+            5,
+            5
+          ],
+          "rotation": 180
+        },
+        "down": {
+          "texture": "#texture",
+          "uv": [
+            5,
+            0,
+            10,
+            5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            0,
+            15,
+            1.5
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            1.5,
+            15,
+            3
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            1.5,
+            15,
+            3
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            1.5,
+            15,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "name": "Rolled lip",
+      "from": [
+        3,
+        9,
+        3
+      ],
+      "to": [
+        13,
+        10,
+        4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            3,
+            15,
+            3.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            3.5,
+            15,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            3.5,
+            15,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Rolled lip",
+      "from": [
+        3,
+        9,
+        12
+      ],
+      "to": [
+        13,
+        10,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            3,
+            15,
+            3.5
+          ],
+          "rotation": 180
+        },
+        "north": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            3.5,
+            15,
+            4
+          ]
+        },
+        "south": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            3.5,
+            15,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            15.5,
+            0,
+            16,
+            0.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Side lip",
+      "from": [
+        12,
+        9,
+        4
+      ],
+      "to": [
+        13,
+        10,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            15.5,
+            4
+          ],
+          "rotation": 180
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            4,
+            14,
+            4.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            4,
+            14,
+            4.5
+          ]
+        }
+      }
+    },
+    {
+      "name": "Side lip",
+      "from": [
+        3,
+        9,
+        4
+      ],
+      "to": [
+        4,
+        10,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#texture",
+          "uv": [
+            15,
+            0,
+            15.5,
+            4
+          ],
+          "rotation": 180
+        },
+        "east": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            4,
+            14,
+            4.5
+          ]
+        },
+        "west": {
+          "texture": "#texture",
+          "uv": [
+            10,
+            4,
+            14,
+            4.5
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/zunpet_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -40.967,
+        -49.066,
+        -24.62
+      ],
+      "scale": [
+        0.907,
+        0.907,
+        0.907
+      ],
+      "translation": [
+        -0.394,
+        1.399,
+        -4.661
+      ]
+    }
+  }
+}

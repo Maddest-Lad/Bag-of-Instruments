@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/kenya_kalimba_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -56,
+        -28,
+        0
+      ],
+      "scale": [
+        1.133,
+        1.133,
+        1.133
+      ],
+      "translation": [
+        0,
+        0.317,
+        -6.484
+      ]
+    }
+  }
+}

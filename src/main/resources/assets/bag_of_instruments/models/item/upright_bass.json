@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/upright_bass_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        178.026,
+        30.111,
+        155.154
+      ],
+      "scale": [
+        0.633,
+        0.633,
+        0.633
+      ],
+      "translation": [
+        -0.541,
+        0,
+        -4.091
+      ]
+    }
+  }
+}

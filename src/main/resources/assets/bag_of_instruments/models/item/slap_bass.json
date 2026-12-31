@@ -1,0 +1,22 @@
+{
+  "parent": "bag_of_instruments:item/slap_bass_hand",
+  "display": {
+    "fixed": {
+      "rotation": [
+        -172.321,
+        26.553,
+        136.516
+      ],
+      "scale": [
+        0.794,
+        0.794,
+        0.794
+      ],
+      "translation": [
+        -0.093,
+        0.301,
+        -3.854
+      ]
+    }
+  }
+}

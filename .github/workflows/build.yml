@@ -1,0 +1,61 @@
+name: Build Bag of Instruments
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  game-tests:
+    name: Game tests (${{ matrix.name }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: current versions
+            args: ''
+          - name: minimum versions
+            args: -Pminimum
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - name: Run game tests
+        shell: bash
+        run: |
+          # A mod loading error can stop the server with status 0 before any tests run.
+          bash ./gradlew --console=plain ${{ matrix.args }} runGameTestServer |
+            awk '{ print } /All [1-9][0-9]* required tests passed/ { passed = 1 } END { exit !passed }'
+
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - name: Check formatting, samples and credits, and build the release
+        run: bash ./gradlew --console=plain build
+      - name: Save JAR
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bag-of-instruments-${{ github.sha }}
+          if-no-files-found: error
+          retention-days: 14
+          path: build/libs/bag-of-instruments-*.jar

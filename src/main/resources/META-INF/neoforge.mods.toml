@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="GPL-3.0-only (code and original artwork). See CREDITS.md for sound licenses."
+issueTrackerURL="https://github.com/Maddest-Lad/Bag-of-Instruments/issues"
+
+[[mods]]
+modId="bag_of_instruments"
+version="${version}"
+displayName="Bag of Instruments"
+authors="Maddest-Lad"
+displayURL="https://github.com/Maddest-Lad/Bag-of-Instruments"
+description="An addon for Immersive Melodies with 43 instruments, including electric pianos, synths, basses, bells and saxophones."
+
+[[dependencies.bag_of_instruments]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="BOTH"
+
+[[dependencies.bag_of_instruments]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.181,21.2)"
+side="BOTH"
+
+[[dependencies.bag_of_instruments]]
+modId="immersive_melodies"
+type="required"
+versionRange="[0.8.2,0.9)"
+ordering="AFTER"
+side="BOTH"
