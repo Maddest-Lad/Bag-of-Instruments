@@ -1,0 +1,20 @@
+# Local samples, test MIDI files and scripts
+/workspace/
+
+# Gradle
+.gradle/
+build/
+/libs/
+/run/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Editors and machine-local settings
+/.idea/
+/.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*

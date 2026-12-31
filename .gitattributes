@@ -1,0 +1,7 @@
+# The same line endings everywhere, so that every checkout builds the same JAR.
+* text=auto eol=lf
+/gradlew.bat text eol=crlf
+*.ogg binary
+*.png binary
+*.jar binary
+*.nbt binary
