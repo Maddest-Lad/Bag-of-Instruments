@@ -4,7 +4,10 @@ package dev.bagofinstruments;
 
 import immersive_melodies.Items;
 import java.util.Collection;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
+import java.util.stream.Collectors;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.gametest.framework.GameTest;
@@ -15,6 +18,9 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.crafting.CraftingInput;
+import net.minecraft.world.item.crafting.RecipeType;
+import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.neoforged.neoforge.common.CreativeModeTabRegistry;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
@@ -69,6 +75,67 @@ public final class InstrumentTests {
             helper.assertTrue(new ItemStack(item).is(tag), "Missing instrument tag: " + instrument.id());
         }
         helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void everyInstrumentIsObtainable(GameTestHelper helper) {
+        Set<Item> obtainable = new HashSet<>();
+        for (var instrument : BagOfInstruments.INSTRUMENTS) {
+            obtainable.addAll(stonecutterOptions(helper, BuiltInRegistries.ITEM.get(instrument.baseInstrument())));
+        }
+        Item squareLead = squareLead();
+        helper.assertFalse(obtainable.contains(squareLead), "Synths must need the Square Lead recipe");
+        obtainable.addAll(stonecutterOptions(helper, squareLead));
+        for (Item item : instrumentItems()) {
+            helper.assertTrue(obtainable.contains(item), "Not obtainable: " + item);
+        }
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void instrumentsSwapFreelyWithinFamily(GameTestHelper helper) {
+        for (Item item : instrumentItems()) {
+            Set<Item> options = stonecutterOptions(helper, item);
+            helper.assertTrue(options.contains(item), "Not in its own family: " + item);
+            for (Item option : options) {
+                helper.assertTrue(
+                        stonecutterOptions(helper, option).equals(options),
+                        "Cannot swap freely between " + item + " and " + option);
+            }
+        }
+        helper.succeed();
+    }
+
+    @GameTest(template = "empty")
+    public static void squareLeadAcceptsQuartzOrAmethyst(GameTestHelper helper) {
+        var level = helper.getLevel();
+        for (Item gem : List.of(net.minecraft.world.item.Items.QUARTZ, net.minecraft.world.item.Items.AMETHYST_SHARD)) {
+            var input = CraftingInput.of(
+                    3,
+                    1,
+                    List.of(
+                            new ItemStack(Items.PIANO.get()),
+                            new ItemStack(net.minecraft.world.item.Items.REDSTONE),
+                            new ItemStack(gem)));
+            var recipe = level.getRecipeManager().getRecipeFor(RecipeType.CRAFTING, input, level);
+            helper.assertTrue(recipe.isPresent(), "No Square Lead recipe with " + gem);
+            ItemStack result = recipe.orElseThrow().value().assemble(input, level.registryAccess());
+            helper.assertTrue(result.is(squareLead()), "Wrong result with " + gem);
+        }
+        helper.succeed();
+    }
+
+    private static Item squareLead() {
+        return BuiltInRegistries.ITEM.get(ResourceLocation.fromNamespaceAndPath(BagOfInstruments.ID, "square_lead"));
+    }
+
+    private static Set<Item> stonecutterOptions(GameTestHelper helper, Item item) {
+        var level = helper.getLevel();
+        var input = new SingleRecipeInput(new ItemStack(item));
+        return level.getRecipeManager().getRecipesFor(RecipeType.STONECUTTING, input, level).stream()
+                .map(recipe ->
+                        recipe.value().assemble(input, level.registryAccess()).getItem())
+                .collect(Collectors.toSet());
     }
 
     private static CreativeModeTab buildTab(GameTestHelper helper, ResourceKey<CreativeModeTab> key) {

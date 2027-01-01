@@ -8,6 +8,22 @@ An addon for [Immersive Melodies](https://github.com/Luke100000/ImmersiveMelodie
 
 ![All instrument models with their in-game names, in Creative tab order](docs/instruments.png)
 
+## Crafting
+
+Put an Immersive Melodies instrument in a stonecutter to turn it into a related one. Once cut, instruments can be freely swapped to another instrument within their own category.
+
+| Initial Instrument | Options |
+| --- | --- |
+| Piano | Pianos, clavinet, organs, harpsichord, celesta, music box |
+| Square Lead | Synths, choir, fretless synth bass |
+| Handpan | Marimba, xylophone, glockenspiel, steel drums, kalimba, musical glass |
+| Triangle | Hand chime, Tinker Bell, village bell |
+| Lute | Banjo, guitars |
+| Ender Bass | Upright bass, electric basses |
+| Vielle | Cellos |
+| Flute | Recorder, ocarina, Solo Vox |
+| Trumpet | Saxophones, ZUNpet |
+
 ## Requirements
 
 | Mod | Version |
@@ -20,9 +36,9 @@ An addon for [Immersive Melodies](https://github.com/Luke100000/ImmersiveMelodie
 
 Run `./gradlew build` with Java 21. The JAR is saved in `build/libs`.
 
-Configure linting before each commit with `git config core.hooksPath .githooks` 
+Configure formatting before each commit with `git config core.hooksPath .githooks` 
 
-To manually trigger linting run `./gradlew spotlessApply`
+To manually trigger formatting run `./gradlew spotlessApply`
 
 ## License
 

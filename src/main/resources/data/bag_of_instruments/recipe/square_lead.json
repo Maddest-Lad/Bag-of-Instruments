@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "tag": "bag_of_instruments:family/piano" },
+    { "item": "minecraft:redstone" },
+    [
+      { "item": "minecraft:quartz" },
+      { "item": "minecraft:amethyst_shard" }
+    ]
+  ],
+  "result": { "id": "bag_of_instruments:square_lead", "count": 1 }
+}

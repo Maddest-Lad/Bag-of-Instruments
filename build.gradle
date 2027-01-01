@@ -83,7 +83,7 @@ if (smoke) {
     }
 }
 
-// Generates the names, sound events and item tag from instruments.json.
+// Generates the names, sound events, item tags and stonecutter recipes
 def instrumentList = file('instruments.json')
 def generatedResources = layout.buildDirectory.dir('generated/instrumentResources')
 def generateInstruments = tasks.register('generateInstruments') {
@@ -92,6 +92,7 @@ def generateInstruments = tasks.register('generateInstruments') {
     doLast {
         def modId = 'bag_of_instruments'
         def outputDir = generatedResources.get().asFile
+        outputDir.deleteDir() // Cleanup recipes of deleted or renamed instruments.
         def writeJson = { path, value ->
             def file = new File(outputDir, path)
             file.parentFile.mkdirs()
@@ -116,6 +117,21 @@ def generateInstruments = tasks.register('generateInstruments') {
         writeJson("assets/$modId/sounds.json", sounds)
         writeJson('data/immersive_melodies/tags/item/instruments.json',
             [replace: false, values: instruments.collect { "$modId:$it.id" }])
+
+        // The stonecutter allows turning any member of a family into any other. A family is an Immersive Melodies instrument and
+        // the instruments based on it. Synths are separate from pianos to reduce clutter.
+        instruments.groupBy { it.synth ? 'synth' : it.basedOn }.each { family, members ->
+            def items = members.collect { "$modId:$it.id".toString() }
+            if (family != 'synth') items.add(0, "immersive_melodies:$family".toString())
+            writeJson("data/$modId/tags/item/family/${family}.json", [replace: false, values: items])
+            items.each { item ->
+                writeJson("data/$modId/recipe/stonecutting/${item.split(':')[1]}.json", [
+                    type: 'minecraft:stonecutting',
+                    ingredient: [tag: "$modId:family/$family"],
+                    result: [id: item, count: 1]
+                ])
+            }
+        }
     }
 }
 
