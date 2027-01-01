@@ -1,10 +1,6 @@
 # Bag of Instruments
 
-<img align="right" src="docs/items.png" width="38%" alt="All item icons in the Bag of Instruments Creative tab">
-
 An addon for [Immersive Melodies](https://github.com/Luke100000/ImmersiveMelodies) with 43 instruments, including electric pianos, synths, guitars, basses, chromatic percussion, and brass.
-
-<br clear="right">
 
 ![All instrument models with their in-game names, in Creative tab order](docs/instruments.png)
 
@@ -34,11 +30,12 @@ Put an Immersive Melodies instrument in a stonecutter to turn it into a related 
 
 ## Building
 
-Run `./gradlew build` with Java 21. The JAR is saved in `build/libs`.
+Run `./gradlew build` with Java 21
 
-Configure formatting before each commit with `git config core.hooksPath .githooks` 
+Enable the pre-commit hook with `git config core.hooksPath .githooks`.
 
-To manually trigger formatting run `./gradlew spotlessApply`
+It checks Java formatting with Spotless (`./gradlew spotlessApply`), and redraws the mod icon and docs image whenever instrument assets change (`uv run scripts/render_images.py` requires Python & [uv](https://docs.astral.sh/uv/)).
+
 
 ## License
 

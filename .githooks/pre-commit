@@ -2,5 +2,26 @@
 # Enable once per clone with: git config core.hooksPath .githooks
 set -e
 cd "$(git rev-parse --show-toplevel)"
-git diff --cached --quiet --diff-filter=ACMR -- '*.java' && exit 0
-exec ./gradlew --quiet spotlessCheck
+
+# Succeeds if the commit changes any of the given files.
+changes() {
+    ! git diff --cached --quiet -- "$@"
+}
+
+if changes '*.java'; then
+    ./gradlew --quiet spotlessCheck
+fi
+
+# Redraw the mod icon and README image, and add them to the commit.
+assets=src/main/resources/assets/bag_of_instruments
+if changes instruments.json "$assets/models" "$assets/textures" docs/icon_bg.png scripts/render_images.py; then
+    if command -v uv >/dev/null 2>&1; then
+        uv run scripts/render_images.py
+    elif python=$(command -v python || command -v python3); then
+        "$python" scripts/render_images.py
+    else
+        echo "uv or Python is needed to redraw the images" >&2
+        exit 1
+    fi
+    git add src/main/resources/icon.png docs/instruments.png
+fi
