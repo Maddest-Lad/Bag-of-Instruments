@@ -1,6 +1,6 @@
 # Bag of Instruments: license and sound credits
 
-The code, models, textures and images are licensed under [GPL-3.0-only](LICENSE). Each sound keeps the license of its source, listed below. The original preset or recording is in parentheses where it differs.
+The code, models, textures and images are licensed under [GPL-3.0-only](LICENSE). The recipe images include item icons from [Immersive Melodies](https://github.com/Luke100000/ImmersiveMelodies) by Luke100000, also licensed under GPL-3.0, and Minecraft textures, which belong to Mojang and are not covered by the GPL. Each sound keeps the license of its source, listed below. The original preset or recording is in parentheses where it differs.
 
 | Source and license | In-game instruments |
 | --- | --- |

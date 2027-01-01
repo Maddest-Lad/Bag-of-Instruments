@@ -12,16 +12,33 @@ if changes '*.java'; then
     ./gradlew --quiet spotlessCheck
 fi
 
-# Redraw the mod icon and README image, and add them to the commit.
-assets=src/main/resources/assets/bag_of_instruments
-if changes instruments.json "$assets/models" "$assets/textures" docs/icon_bg.png scripts/render_images.py; then
+run_python() {
     if command -v uv >/dev/null 2>&1; then
-        uv run scripts/render_images.py
+        uv run "$@"
     elif python=$(command -v python || command -v python3); then
-        "$python" scripts/render_images.py
+        "$python" "$@"
     else
-        echo "uv or Python is needed to redraw the images" >&2
+        echo "uv or Python is needed to run $1" >&2
         exit 1
     fi
-    git add src/main/resources/icon.png docs/instruments.png
+}
+
+# Redraw the mod icon and docs image, and add them to the commit.
+assets=src/main/resources/assets/bag_of_instruments
+if changes instruments.json "$assets/models" "$assets/textures" docs/icon_bg.png scripts/render_images.py; then
+    run_python scripts/render_images.py
+    git add src/main/resources/icon.png docs/icon.png docs/instruments.png
+fi
+
+# Redraw the recipe images, and add them to the commit.
+if changes instruments.json "$assets/models" "$assets/textures" src/main/resources/data/bag_of_instruments/recipe \
+    scripts/render_images.py scripts/render_recipes.py; then
+    run_python scripts/render_recipes.py
+    git add docs/crafting.png docs/stonecutting.png
+fi
+
+# Rewrite the CurseForge and Modrinth description, and add it to the commit.
+if changes README.md CREDITS.md scripts/write_description.py; then
+    run_python scripts/write_description.py
+    git add docs/description.md
 fi

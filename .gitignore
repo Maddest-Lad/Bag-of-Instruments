@@ -9,6 +9,9 @@ build/
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
 
+# Python
+__pycache__/
+
 # Editors and machine-local settings
 /.idea/
 /.vscode/

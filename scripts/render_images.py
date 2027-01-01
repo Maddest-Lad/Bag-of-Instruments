@@ -10,9 +10,8 @@
 
 Outputs:
     src/main/resources/icon.png
+    docs/icon.png (a copy, for project pages)
     docs/instruments.png
-
-Run via `uv run scripts/render_images.py` (also triggered by .githooks/pre-commit).
 """
 
 import json
@@ -31,6 +30,8 @@ DOCS = PROJECT / "docs"
 
 ICON_INSTRUMENT = "star_theme"
 ICON_FILL = 0.84
+BANNER_TEXT = "Bag of Instruments"
+TEXT_OUTLINE = "#1b1a2b"
 
 
 # --- Image layout ---
@@ -50,7 +51,8 @@ def draw_icon():
 
 
 def draw_overview(instruments):
-    """Draws docs/instruments.png."""
+    """Draws docs/instruments.png: the banner text above a grid of every instrument."""
+    banner_height = 190
     columns = 9
     cell_width, cell_height = 208, 225
     picture_box = (178, 138)
@@ -60,20 +62,26 @@ def draw_overview(instruments):
     font = load_font(24)
 
     rows = [instruments[i : i + columns] for i in range(0, len(instruments), columns)]
-    sheet = Image.new("RGBA", (columns * cell_width, len(rows) * cell_height))
+    sheet = Image.new("RGBA", (columns * cell_width, banner_height + len(rows) * cell_height))
     draw = ImageDraw.Draw(sheet)
+    draw_banner(draw, sheet.width / 2, banner_height / 2)
 
     for row, members in enumerate(rows):
         left = (sheet.width - len(members) * cell_width) / 2
-        top = row * cell_height
+        top = banner_height + row * cell_height
         for column, instrument in enumerate(members):
             middle = left + (column + 0.5) * cell_width
             picture = draw_to_fit(load_faces(instrument["id"]), picture_box)
             paste_centered(sheet, picture, middle, top + picture_middle)
             for line_num, line in enumerate(split_name(instrument["name"], font)):
                 position = (middle, top + text_top + line_num * line_height)
-                draw.text(position, line, "white", font, anchor="ma", stroke_width=2, stroke_fill="#1b1a2b")
+                draw.text(position, line, "white", font, anchor="ma", stroke_width=2, stroke_fill=TEXT_OUTLINE)
     return sheet
+
+
+def draw_banner(draw, x, y):
+    font = load_font(120)
+    draw.text((x, y), BANNER_TEXT, "white", font, anchor="mm", stroke_width=8, stroke_fill=TEXT_OUTLINE)
 
 
 def split_name(name, font, max_width=155):
@@ -309,5 +317,7 @@ def rasterize_face(face, pixels, size, scale, center, image, depth_buffer):
 
 if __name__ == "__main__":
     instruments = json.loads((PROJECT / "instruments.json").read_text("utf-8"))
-    save(draw_icon(), RESOURCES / "icon.png")
+    icon = draw_icon()
+    save(icon, RESOURCES / "icon.png")
+    save(icon, DOCS / "icon.png")
     save(draw_overview(instruments), DOCS / "instruments.png")
