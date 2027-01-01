@@ -59,3 +59,54 @@ jobs:
           if-no-files-found: error
           retention-days: 14
           path: build/libs/bag-of-instruments-*.jar
+
+  # Keeps a release pull request open with the next version and changelog. Merging it creates the tag and GitHub release.
+  release-please:
+    if: github.event_name == 'push'
+    needs: [game-tests, build]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    concurrency: release-please
+    permissions:
+      contents: write
+      issues: write # for the labels on the pull request
+      pull-requests: write
+    outputs:
+      release_created: ${{ steps.release.outputs.release_created }}
+      tag_name: ${{ steps.release.outputs.tag_name }}
+      body: ${{ steps.release.outputs.body }}
+    steps:
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
+        id: release
+
+  publish:
+    if: needs.release-please.outputs.release_created == 'true'
+    needs: release-please
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - name: Build the JAR
+        run: bash ./gradlew --console=plain jar
+      - name: Add the JAR to the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.release-please.outputs.tag_name }}
+        # The version is part of the name, so this fails if build.gradle does not match the tag.
+        run: gh release upload "$TAG" "build/libs/bag-of-instruments-${TAG#v}.jar" --clobber --repo "$GITHUB_REPOSITORY"
+      - name: Upload the JAR to CurseForge
+        if: vars.CURSEFORGE_PROJECT_ID != ''
+        env:
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          RELEASE_NOTES: ${{ needs.release-please.outputs.body }}
+        run: bash ./gradlew --console=plain publishCurseforge

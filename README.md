@@ -36,6 +36,19 @@ Enable the pre-commit hook with `git config core.hooksPath .githooks`.
 
 It checks Java formatting with Spotless (`./gradlew spotlessApply`), and redraws the mod icon and docs image whenever instrument assets change (`uv run scripts/render_images.py` requires Python & [uv](https://docs.astral.sh/uv/)).
 
+## Releasing
+
+Versions follow [Semantic Versioning](https://semver.org) and come from [Conventional Commits](https://www.conventionalcommits.org) on `main`:
+
+| Commit | Use for | Before 1.0.0 | From 1.0.0 |
+| --- | --- | --- | --- |
+| `fix:` | Bug fixes, corrected sounds or models | Patch | Patch |
+| `feat:` | New instruments or features | Minor | Minor |
+| `feat!:` or `fix!:` | Anything that breaks existing worlds or modpacks, such as removing or renaming an instrument ID or dropping a supported version | Minor | Major |
+
+Other types, such as `docs:`, `chore:` and `refactor:`, do not cause a release.
+
+[release-please](https://github.com/googleapis/release-please) collects these commits in a release pull request. Merge it to update the version and changelog, create the GitHub release, and upload the JAR to CurseForge.
 
 ## License
 
