@@ -60,7 +60,7 @@ jobs:
           retention-days: 14
           path: build/libs/bag-of-instruments-*.jar
 
-  # Keeps a release pull request open with the next version and changelog. Merging it creates the tag and GitHub release.
+  # Keeps a release pull request open with the next version and changelog. Merging it creates the tag and a draft GitHub release.
   release-please:
     if: github.event_name == 'push'
     needs: [game-tests, build]
@@ -79,6 +79,7 @@ jobs:
       - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
         id: release
 
+  # Publishes the draft last, because files cannot be added to a published release when immutable releases are enabled.
   publish:
     if: needs.release-please.outputs.release_created == 'true'
     needs: release-please
@@ -97,7 +98,7 @@ jobs:
           cache: gradle
       - name: Build the JAR
         run: bash ./gradlew --console=plain jar
-      - name: Add the JAR to the GitHub release
+      - name: Add the JAR to the draft GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ needs.release-please.outputs.tag_name }}
@@ -110,3 +111,8 @@ jobs:
           CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
           RELEASE_NOTES: ${{ needs.release-please.outputs.body }}
         run: bash ./gradlew --console=plain publishCurseforge
+      - name: Publish the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.release-please.outputs.tag_name }}
+        run: gh release edit "$TAG" --draft=false --repo "$GITHUB_REPOSITORY"
