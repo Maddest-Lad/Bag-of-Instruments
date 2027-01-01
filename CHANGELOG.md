@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/Maddest-Lad/Bag-of-Instruments/compare/v0.1.0...v0.1.1) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ci:** attach the JAR before publishing the release ([7443047](https://github.com/Maddest-Lad/Bag-of-Instruments/commit/74430475d450bb00018f73e41862f2cf04eeecc9))
+
 ## 0.1.0 (2027-01-01)
 
 
